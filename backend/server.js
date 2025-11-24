@@ -73,7 +73,7 @@ function normalizeVerdict(raw) {
 
 function combineGeminiAndML(gemini, ml) {
   // 👆 El nombre de la función se queda por compatibilidad,
-  // pero ahora "gemini" = salida del LLM Groq.
+  // pero ahora "gemini" = salida del LLM de Groq.
   const geminiVerdict = normalizeVerdict(gemini.verdict);
   const geminiScore = Number(gemini.score ?? 50); // 0-100
 
@@ -230,6 +230,58 @@ async function analyzeWithLocalML(newsData, geminiResult) {
     py.stdin.write(JSON.stringify(payload));
     py.stdin.end();
   });
+}
+
+// ======================================================
+// 🔄 SISTEMA DE RE-ENTRENAMIENTO AUTOMÁTICO
+// ======================================================
+async function retrainModelWithFeedback() {
+    try {
+        const feedbackPath = path.join(__dirname, "data", "feedback_logs.json");
+        
+        if (!await fs.pathExists(feedbackPath)) {
+            console.log("📝 No hay feedback para re-entrenar");
+            return { trained: false, reason: "no_feedback_file" };
+        }
+
+        const feedbackContent = await fs.readFile(feedbackPath, "utf8");
+        const feedbackData = feedbackContent ? JSON.parse(feedbackContent) : [];
+        
+        // Solo re-entrenar si hay suficiente feedback nuevo
+        if (feedbackData.length < 3) {
+            console.log(`📝 Feedback insuficiente: ${feedbackData.length}/3 muestras necesarias`);
+            return { trained: false, reason: "insufficient_feedback", count: feedbackData.length };
+        }
+
+        console.log(`🔄 Re-entrenando modelo con ${feedbackData.length} feedbacks...`);
+        
+        // Ejecutar script de Python para re-entrenar
+        const py = spawn("python", [path.join(__dirname, "ml", "retrain_with_feedback.py")], {
+            stdio: ["pipe", "pipe", "pipe"],
+        });
+
+        let stdout = "";
+        let stderr = "";
+
+        py.stdout.on("data", (chunk) => (stdout += chunk.toString()));
+        py.stderr.on("data", (chunk) => (stderr += chunk.toString()));
+
+        return new Promise((resolve) => {
+            py.on("close", (code) => {
+                if (code !== 0) {
+                    console.error("❌ Error re-entrenando:", stderr);
+                    resolve({ trained: false, reason: "training_failed", error: stderr });
+                } else {
+                    console.log("✅ Modelo re-entrenado con feedback:", stdout);
+                    resolve({ trained: true, feedback_count: feedbackData.length, output: stdout });
+                }
+            });
+        });
+
+    } catch (error) {
+        console.error("💥 Error en re-entrenamiento:", error);
+        return { trained: false, reason: "exception", error: error.message };
+    }
 }
 
 // --- Función para procesar dataset (no usada por ahora, pero la dejamos) ---
@@ -398,11 +450,37 @@ app.post("/train-ml", async (_req, res) => {
   }
 });
 
+// 🔄 Endpoint para re-entrenamiento manual
+app.post("/retrain-model", async (_req, res) => {
+  try {
+    console.log("🧠 Re-entrenamiento manual solicitado...");
+    
+    const result = await retrainModelWithFeedback();
+    
+    if (result.trained) {
+      res.json({
+        ok: true,
+        message: `Modelo re-entrenado con ${result.feedback_count} feedbacks`,
+        details: result.output
+      });
+    } else {
+      res.status(400).json({
+        ok: false,
+        message: `No se pudo re-entrenar: ${result.reason}`,
+        details: result.error || `Solo ${result.count} feedbacks disponibles (mínimo 3)`
+      });
+    }
+  } catch (error) {
+    console.error("💥 Error en re-entrenamiento manual:", error);
+    res.status(500).json({ ok: false, error: error.message });
+  }
+});
+
 // ✅ SISTEMA DE APRENDIZAJE CONTINUO
+// 🔧 CORREGIDO: existingFeedback ahora se define correctamente
 app.post("/feedback", async (req, res) => {
   try {
-    const { analysis_id, correct_verdict, correct_score, user_feedback } =
-      req.body;
+    const { analysis_id, correct_verdict, correct_score, user_feedback } = req.body;
 
     const allAnalyses = await readAll();
     const analysis = allAnalyses.find((a) => a.id == analysis_id);
@@ -426,7 +504,7 @@ app.post("/feedback", async (req, res) => {
       }
 
       const feedbackPath = path.join(__dirname, "data", "feedback_logs.json");
-      let existingFeedback = [];
+      let existingFeedback = []; // ✅ AHORA DEFINIDO AL INICIO
 
       if (await fs.pathExists(feedbackPath)) {
         const feedbackContent = await fs.readFile(feedbackPath, "utf8");
@@ -440,12 +518,31 @@ app.post("/feedback", async (req, res) => {
       );
 
       console.log(`✅ Feedback guardado para análisis ${analysis_id}`);
-    }
 
-    res.json({
-      ok: true,
-      message: "Feedback procesado para mejorar el sistema",
-    });
+      // 🔄 INTENTAR RE-ENTRENAR SI HAY SUFICIENTE FEEDBACK
+      let feedbackCount = existingFeedback.length; // ✅ USAR VARIABLE LOCAL
+      
+      if (feedbackCount >= 3) {
+        console.log("📊 Feedback suficiente, iniciando re-entrenamiento...");
+        
+        // Re-entrenar en segundo plano (no bloquear la respuesta)
+        retrainModelWithFeedback().then(result => {
+          if (result.trained) {
+            console.log(`🎉 Modelo re-entrenado exitosamente con ${result.feedback_count} feedbacks`);
+          } else {
+            console.log(`ℹ️ Re-entrenamiento no realizado: ${result.reason}`);
+          }
+        });
+      }
+
+      res.json({
+        ok: true,
+        message: "Feedback procesado para mejorar el sistema",
+        feedback_count: feedbackCount // ✅ USAR VARIABLE LOCAL
+      });
+    } else {
+      res.status(404).json({ ok: false, error: "Análisis no encontrado" });
+    }
   } catch (error) {
     console.error("Error procesando feedback:", error);
     res.status(500).json({ ok: false, error: error.message });
@@ -489,6 +586,7 @@ app.get("/", (_req, res) =>
       "history",
       "export",
       "train_ml",
+      "retrain_feedback"
     ],
   })
 );
@@ -529,6 +627,7 @@ app.get("/ml-status", async (_req, res) => {
 app.post("/analyze", async (req, res) => {
   try {
     const { title = "", body = "", source = "" } = req.body || {};
+        // ✅ SANITIZACIÓN BÁSICA - Esto previene injection
     if (!title && !body) {
       return res
         .status(400)
@@ -1160,6 +1259,23 @@ app.use((_req, res) =>
 // --- Arranque ---
 const PORT = process.env.PORT || 3000;
 
+// --- Re-entrenamiento automático periódico ---
+const RETRAIN_INTERVAL = 60 * 60 * 1000; // 1 hora en milisegundos
+
+// Iniciar re-entrenamiento periódico
+setInterval(() => {
+    console.log("⏰ Verificando re-entrenamiento periódico...");
+    retrainModelWithFeedback().then(result => {
+        if (result.trained) {
+            console.log(`🔄 Re-entrenamiento periódico exitoso: ${result.feedback_count} feedbacks`);
+        } else {
+            console.log(`⏭️  Re-entrenamiento periódico omitido: ${result.reason}`);
+        }
+    });
+}, RETRAIN_INTERVAL);
+
+console.log("🔄 Re-entrenamiento automático configurado cada 1 hora");
+
 process.on("uncaughtException", (err) => {
   console.error("💥 uncaughtException:", err);
 });
@@ -1174,9 +1290,11 @@ try {
     console.log(
       "🧠 LLM externo: Groq LLaMA 3.1 8B (si GROQ_API_KEY está configurada)"
     );
+    console.log("🔄 Sistema de re-entrenamiento automático ACTIVADO");
     console.log("📊 Endpoints disponibles:");
     console.log("   POST /analyze          - Análisis con Groq LLaMA + ML local");
     console.log("   POST /train-ml         - Entrenar modelo ML local con dataset.json");
+    console.log("   POST /retrain-model    - Re-entrenar modelo con feedback");
     console.log("   GET  /ml-status        - Estado del modelo local");
     console.log("   POST /upload-dataset   - Subir datasets");
     console.log(

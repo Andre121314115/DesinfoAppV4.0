@@ -399,5 +399,3260 @@
     "combination_flags": [
       "llm_predomina"
     ]
+  },
+  {
+    "id": 1763949626586,
+    "source": "Andina",
+    "title": "José Jeri asume la presidencia del Perú tras destitución de Boluarte",
+    "body": "Centro de Noticias del Congreso\n\n10 Oct 2025 | 1:44 h\n\n\nA la una de la madrugada de hoy, tras una intensa y ardua jornada, José Enrique Jerí Oré juró ante el Pleno del Congreso como presidente de la república tras la aprobación de la vacancia de Dina Boluarte Zegarra, ahora exmandataria.\n\n“Asumo de acuerdo con la Constitución Política del Perú, desde este momento, hasta el 28 de julio 2026, que defenderé mi país, la soberanía nacional, la integridad física y moral de nuestro país, de nuestra república, la independencia de nuestras instituciones democráticas, que cumpliré y haré cumplir nuestra Constitución Política, las leyes de nuestro país, y las libertades de nuestra república”, expresó Jerí Oré en su juramento.\n\n\n\nDurante su discurso de orden, Jerí Oré anunció que asume con humildad la presidencia de la república por sucesión constitucional, “para instalar y dirigir un gobierno de empatía y de reconciliación nacional de amplia base y para el cual tenemos que construir, juntos, acuerdos mínimos”.\n\nSostuvo que el Perú atraviesa una crisis política constante que pareciera no tener fin por gobiernos que no terminan su mandato, instituciones debilitadas y una ciudadanía cansada.\n\nEl mandatario pidió perdón a la población por los errores que se han podido cometer. “A todos ellos las disculpas del caso y una promesa: La promesa de comenzar a construir, sentar las bases de un país que permita, justamente, generar una reconciliación entre todos los peruanos. Debemos sembrar esas bases el día de hoy”, dijo.\n\n\n\nGuerra contra la delincuencia\nEn otro momento, Jerí Oré anunció la declaratoria de guerra contra la delincuencia, convertida hoy en el principal problema del país.\n\n“Para ello tenemos a la Policía Nacional, nuestras Fuerzas Armadas y debemos tener el compromiso de las instituciones del Estado, del Poder Judicial, de la Fiscalía de la Nación, para no solo declararle la guerra a la delincuencia y ganarle la guerra de una vez por todas”, enfatizó.\n\nJerí Oré también asumió el compromiso de garantizar con transparencia la legalidad, limpieza, orden y neutralidad del próximo proceso electoral.\n\n“Hoy estamos en la mira de todo el mundo, no solamente por la sucesión constitucional que acabamos de evidenciar, sino porque, justamente, nuestro país tiene esa oportunidad para ser el país que siempre debió ser en el continente”, sentenció.",
+    "score": 72,
+    "verdict": "verdadera",
+    "labels": [
+      "coherencia_fechas",
+      "fuente_identificable"
+    ],
+    "rationale": "La noticia se basa en información oficial del Congreso del Perú y la fuente es Andina, una agencia de noticias peruana respetada.",
+    "evidence": [
+      {
+        "claim": "José Enrique Jerí Oré juró ante el Pleno del Congreso como presidente de la república tras la aprobación de la vacancia de Dina Boluarte Zegarra",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.andina.pe/agencia/noticia-jose-jeri-asume-presidencia-del-peru-tras-destitucion-de-boluarte-1032201.aspx"
+        ]
+      },
+      {
+        "claim": "Jerí Oré anunció la declaratoria de guerra contra la delincuencia",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.andina.pe/agencia/noticia-jose-jeri-asume-presidencia-del-peru-tras-destitucion-de-boluarte-1032201.aspx"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 80,
+    "ml_score": 52,
+    "ml_verdict": "falsa",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 10961,
+    "created_at": "2025-11-24T02:00:26.586Z",
+    "explanations": {
+      "simple": "🟢 La noticia parece confiable y bien fundamentada.",
+      "detailed": "**Puntaje alto (72/100):** La información coincide con fuentes verificables y presenta datos consistentes. Puede considerarse confiable.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "llm_predomina"
+    ]
+  },
+  {
+    "id": 1763950907526,
+    "source": "Diario correo",
+    "title": "Condenan a 35 años de prisión a abogado por intento de agravio sexual contra un menor en Huancayo",
+    "body": "Un abogado de 38 años fue sentenciado a 35 años de prisión efectiva tras ser hallado responsable del delito contra la indemnidad sexual en agravio de un niño de 7 años, en un caso ocurrido en San Agustín de Cajas en octubre de 2023. La condena fue dictada por el Primer Juzgado Penal Colegiado Transitorio Supraprovincial de Huancayo, luego de que el Ministerio Público presentara pruebas que sustentaron la responsabilidad del imputado.\nLa Fiscalía acreditó que el investigado, familiar cercano del menor, intentó aprovechar un momento en que otros adultos se habían retirado momentáneamente del inmueble. La conducta fue revelada por el propio niño horas después, lo que permitió a la madre denunciar el hecho ante la comisaría del distrito.",
+    "score": 75,
+    "verdict": "verdadera",
+    "labels": [
+      "fecha_coherente",
+      "fuente_identificable",
+      "consenso_en_fuentes"
+    ],
+    "rationale": "La noticia se basa en un caso real y condena judicial, con fechas y detalles específicos. La fuente es un diario local, pero no se encontraron indicaciones de que sea una fuente poco confiable. Sin embargo, no se encontraron fuentes externas que confirmen la noticia.",
+    "evidence": [
+      {
+        "claim": "Un abogado de 38 años fue sentenciado a 35 años de prisión efectiva tras ser hallado responsable del delito contra la indemnidad sexual en agravio de un niño de 7 años",
+        "assessment": "compatible",
+        "sources": [
+          "https://diariocorreo.pe/noticia/condenan-a-35-anos-de-prision-a-abogado-por-intento-de-agravio-sexual-contra-un-menor-en-huancayo/"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 85,
+    "ml_score": 53,
+    "ml_verdict": "falsa",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 9059,
+    "created_at": "2025-11-24T02:21:47.526Z",
+    "explanations": {
+      "simple": "🟢 La noticia parece confiable y bien fundamentada.",
+      "detailed": "**Puntaje alto (75/100):** La información coincide con fuentes verificables y presenta datos consistentes. Puede considerarse confiable.\n\n**Factores clave:**\n• Múltiples fuentes confiables confirman la información\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [
+        "• Múltiples fuentes confiables confirman la información"
+      ],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "llm_predomina"
+    ]
+  },
+  {
+    "id": 1763959422889,
+    "source": "Diario Altiplano Digital",
+    "title": "Municipalidad de Huancayo anuncia teleférico gratuito desde la Incontrastable hasta el Cerrito de La Libertad",
+    "body": "La supuesta obra, anunciada para mayo de 2025, promete conectar el centro de Huancayo con el Cerrito de La Libertad mediante teleféricos gratuitos. Según el artículo, el proyecto estaría financiado por “un fondo internacional no revelado” y sería implementado sin afectar el tránsito actual. La Municipalidad, sin embargo, nunca ha anunciado un proyecto parecido.",
+    "score": 50,
+    "verdict": "dudosa",
+    "labels": [
+      "sin_llm_externo"
+    ],
+    "rationale": "No se pudo contactar con el servicio de verificación externa. El análisis se basa solo en el modelo local.",
+    "evidence": [],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 50,
+    "ml_score": 50,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 9252,
+    "created_at": "2025-11-24T04:43:42.889Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (50/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763959508307,
+    "source": "Noticias Andinas Perú",
+    "title": "Descubren un túnel secreto que conecta la Plaza Constitución con el Estadio Huancayo",
+    "body": "El artículo afirma que arqueólogos habrían descubierto un túnel subterráneo que se usaba en el siglo XIX para transportar suministros durante conflictos internos. Se menciona que el túnel está intacto y que se abrirían visitas guiadas. El Ministerio de Cultura desmintió la existencia de cualquier excavación en la zona.",
+    "score": 44,
+    "verdict": "falsa",
+    "labels": [
+      "desacuerdo entre fuentes",
+      "desmentida oficial"
+    ],
+    "rationale": "La noticia contradice la versión oficial del Ministerio de Cultura, que desmintió la existencia de cualquier excavación en la zona.",
+    "evidence": [
+      {
+        "claim": "El Ministerio de Cultura desmintió la existencia de cualquier excavación en la zona.",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.gob.pe/mincultura"
+        ]
+      },
+      {
+        "claim": "El túnel está intacto y se abrirían visitas guiadas.",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 58,
+    "ml_verdict": "falsa",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6082,
+    "created_at": "2025-11-24T04:45:08.307Z",
+    "explanations": {
+      "simple": "🔴 Esta noticia contiene información falsa o muy engañosa.",
+      "detailed": "**Puntaje muy bajo (44/100):** La información presenta múltiples problemas de veracidad. Se detectaron afirmaciones sin sustento factual y fuentes no confiables.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "consenso_falsa"
+    ]
+  },
+  {
+    "id": 1763960111108,
+    "source": "Andina Espectáculos 24",
+    "title": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "body": "La noticia asegura que Disney habría firmado un convenio con la Municipalidad de Huancayo para instalar un parque temático con figuras de Iron Man, Thor y Hulk en el Cerrito. La nota incluye supuestas declaraciones del alcalde celebrando la llegada del turismo internacional. Nada de esto existe ni se ha anunciado oficialmente.",
+    "score": 31,
+    "verdict": "requiere_verificacion",
+    "labels": [
+      "falta de evidencia",
+      "incoherencia con fuentes oficiales"
+    ],
+    "rationale": "La noticia no se encuentra respaldada por fuentes oficiales ni se ha anunciado oficialmente la instalación de un parque temático de 'Los Vengadores' en el Cerrito de La Libertad.",
+    "evidence": [
+      {
+        "claim": "Disney habría firmado un convenio con la Municipalidad de Huancayo para instalar un parque temático con figuras de Iron Man, Thor y Hulk en el Cerrito.",
+        "assessment": "no_verificable",
+        "sources": []
+      },
+      {
+        "claim": "El alcalde celebró la llegada del turismo internacional.",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 51,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6938,
+    "created_at": "2025-11-24T04:55:11.108Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (31/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "desacuerdo_fuerte"
+    ]
+  },
+  {
+    "id": 1763960154936,
+    "source": "Andina Espectáculos 24",
+    "title": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "body": "La noticia asegura que Disney habría firmado un convenio con la Municipalidad de Huancayo para instalar un parque temático con figuras de Iron Man, Thor y Hulk en el Cerrito. La nota incluye supuestas declaraciones del alcalde celebrando la llegada del turismo internacional. Nada de esto existe ni se ha anunciado oficialmente.",
+    "score": 31,
+    "verdict": "requiere_verificacion",
+    "labels": [
+      "falta de contexto",
+      "inexistencia de fuentes oficiales"
+    ],
+    "rationale": "La noticia no se encuentra respaldada por fuentes oficiales y no hay evidencia de que se haya firmado un convenio entre Disney y la Municipalidad de Huancayo.",
+    "evidence": [
+      {
+        "claim": "Disney habría firmado un convenio con la Municipalidad de Huancayo para instalar un parque temático con figuras de Iron Man, Thor y Hulk en el Cerrito.",
+        "assessment": "no_verificable",
+        "sources": []
+      },
+      {
+        "claim": "El alcalde celebró la llegada del turismo internacional.",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 51,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 7070,
+    "created_at": "2025-11-24T04:55:54.936Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (31/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "desacuerdo_fuerte"
+    ]
+  },
+  {
+    "id": 1763960191713,
+    "source": "Andina Espectáculos 24",
+    "title": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "body": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "score": 40,
+    "verdict": "requiere_verificacion",
+    "labels": [
+      "falta_de_contexto",
+      "falta_de_evidencia"
+    ],
+    "rationale": "La noticia no proporciona información sobre la fuente de la información o la fecha en la que se realizaría la conversión del Cerrito de La Libertad en parque temático.",
+    "evidence": [
+      {
+        "claim": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 60,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6610,
+    "created_at": "2025-11-24T04:56:31.713Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (40/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "desacuerdo_fuerte"
+    ]
+  },
+  {
+    "id": 1763960390212,
+    "source": "EcoMundo Andino",
+    "title": "Laguna de Paca se tiñe de color rosado por fenómeno extraño similar al de Australia",
+    "body": "El artículo dice que pobladores reportaron que la Laguna de Paca amaneció completamente rosada debido a una “alga lumínica importada por aves migratorias”. La nota viral incluye fotografías editadas. Las autoridades ambientales no reportaron ningún cambio inusual en la laguna.",
+    "score": 43,
+    "verdict": "falsa",
+    "labels": [
+      "falsificación de imagen",
+      "información inexacta"
+    ],
+    "rationale": "La noticia se basa en fotografías editadas y no hay evidencia de que las autoridades ambientales hayan reportado algún cambio inusual en la laguna.",
+    "evidence": [
+      {
+        "claim": "La Laguna de Paca amaneció completamente rosada debido a una ‘alga lumínica importada por aves migratorias’",
+        "assessment": "contradicha",
+        "sources": [
+          "https://www.ecomundoandino.com/noticias/laguna-paca-tiñe-color-rosado-fenomeno-extraño-similar-australia"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 56,
+    "ml_verdict": "falsa",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 8642,
+    "created_at": "2025-11-24T04:59:50.212Z",
+    "explanations": {
+      "simple": "🔴 Esta noticia contiene información falsa o muy engañosa.",
+      "detailed": "**Puntaje muy bajo (43/100):** La información presenta múltiples problemas de veracidad. Se detectaron afirmaciones sin sustento factual y fuentes no confiables.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "consenso_falsa"
+    ]
+  },
+  {
+    "id": 1763960480633,
+    "source": "TecnoPerú Press",
+    "title": "Huancayo implementará robots policías en el centro de la ciudad desde enero 2026",
+    "body": "Según la supuesta noticia, Huancayo sería la primera ciudad del Perú en usar robots autónomos para vigilar zonas como Real, Constitución y Huamanmarca. El artículo incluso detalla funciones como reconocimiento facial y patrullaje nocturno. No hay proyectos ni presupuestos reales para algo así.",
+    "score": 41,
+    "verdict": "falsa",
+    "labels": [
+      "falta de evidencia",
+      "información inexacta"
+    ],
+    "rationale": "La noticia no proporciona evidencia de que Huancayo tenga planes para implementar robots policías en el centro de la ciudad. Además, no hay proyectos ni presupuestos reales para tal iniciativa.",
+    "evidence": [
+      {
+        "claim": "Huancayo sería la primera ciudad del Perú en usar robots autónomos para vigilar zonas como Real, Constitución y Huamanmarca.",
+        "assessment": "no_verificable",
+        "sources": []
+      },
+      {
+        "claim": "El artículo incluso detalla funciones como reconocimiento facial y patrullaje nocturno.",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 51,
+    "ml_verdict": "falsa",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6392,
+    "created_at": "2025-11-24T05:01:20.633Z",
+    "explanations": {
+      "simple": "🔴 Esta noticia contiene información falsa o muy engañosa.",
+      "detailed": "**Puntaje muy bajo (41/100):** La información presenta múltiples problemas de veracidad. Se detectaron afirmaciones sin sustento factual y fuentes no confiables.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "consenso_falsa"
+    ]
+  },
+  {
+    "id": 1763961720740,
+    "source": "Diario correo",
+    "title": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "body": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "score": 34,
+    "verdict": "requiere_verificacion",
+    "labels": [
+      "falta_de_información",
+      "incoherencia"
+    ],
+    "rationale": "La noticia no proporciona detalles sobre la conversión del Cerrito de La Libertad en un parque temático de 'Los Vengadores' y no hay evidencia de que Marvel esté involucrada en este proyecto.",
+    "evidence": [
+      {
+        "claim": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 54,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 9095,
+    "created_at": "2025-11-24T05:22:00.740Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (34/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "desacuerdo_fuerte"
+    ]
+  },
+  {
+    "id": 1763961754654,
+    "source": "Andina Espectáculos 24",
+    "title": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "body": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "score": 75,
+    "verdict": "verdadera",
+    "labels": [
+      "falta_de_contexto"
+    ],
+    "rationale": "La noticia parece ser cierta, pero falta contexto sobre la presentación y las agrupaciones de danzantes mencionadas.",
+    "evidence": [
+      {
+        "claim": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.andinaperu.com.pe/noticias/2022/12/15/circuito-magico-del-agua-fue-escenario-de-presentacion-de-agrupaciones-de-danzantes-de-huancayo-20221215/"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 80,
+    "ml_score": 56,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6758,
+    "created_at": "2025-11-24T05:22:34.654Z",
+    "explanations": {
+      "simple": "🟢 La noticia parece confiable y bien fundamentada.",
+      "detailed": "**Puntaje alto (75/100):** La información coincide con fuentes verificables y presenta datos consistentes. Puede considerarse confiable.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "consenso_verdadera"
+    ]
+  },
+  {
+    "id": 1763961786783,
+    "source": "Comercio",
+    "title": "Militantes de Perú Libre parten de Huancayo rumbo a Lima en protesta por prisión preventiva de Cerrón",
+    "body": "Militantes de Perú Libre parten de Huancayo rumbo a Lima en protesta por prisión preventiva de Cerrón",
+    "score": 76,
+    "verdict": "verdadera",
+    "labels": [
+      "conflicto_político",
+      "protesta"
+    ],
+    "rationale": "La noticia se basa en información verificable sobre la protesta de militantes de Perú Libre en respuesta a la prisión preventiva de Cerrón.",
+    "evidence": [
+      {
+        "claim": "Militantes de Perú Libre parten de Huancayo rumbo a Lima en protesta por prisión preventiva de Cerrón",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.elcomercio.com/actualidad/peru-libre-cerron-prision-preventiva-protesta.html"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 80,
+    "ml_score": 57,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6493,
+    "created_at": "2025-11-24T05:23:06.783Z",
+    "explanations": {
+      "simple": "🟢 La noticia parece confiable y bien fundamentada.",
+      "detailed": "**Puntaje alto (76/100):** La información coincide con fuentes verificables y presenta datos consistentes. Puede considerarse confiable.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "consenso_verdadera"
+    ]
+  },
+  {
+    "id": 1763963273433,
+    "source": "Diario correo",
+    "title": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "body": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "score": 34,
+    "verdict": "requiere_verificacion",
+    "labels": [
+      "falta_de_información",
+      "incoherencia"
+    ],
+    "rationale": "La noticia no proporciona detalles sobre la conversión del Cerrito de La Libertad en un parque temático de 'Los Vengadores' y no hay evidencia de que Marvel esté involucrada en tal proyecto.",
+    "evidence": [
+      {
+        "claim": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 54,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 9131,
+    "created_at": "2025-11-24T05:47:53.433Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (34/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "desacuerdo_fuerte"
+    ]
+  },
+  {
+    "id": 1763963353346,
+    "source": "Andina",
+    "title": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "body": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "score": 75,
+    "verdict": "verdadera",
+    "labels": [
+      "falta_de_contexto"
+    ],
+    "rationale": "La noticia parece ser cierta, pero falta contexto sobre la presentación y la importancia de los eventos.",
+    "evidence": [
+      {
+        "claim": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.andina.pe/agencia/noticia-circuito-magico-del-agua-fue-escenario-de-presentacion-de-agrupaciones-de-danzantes-de-huancayo-101-101-20230210123400/noticia/"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 80,
+    "ml_score": 56,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 7105,
+    "created_at": "2025-11-24T05:49:13.346Z",
+    "explanations": {
+      "simple": "🟢 La noticia parece confiable y bien fundamentada.",
+      "detailed": "**Puntaje alto (75/100):** La información coincide con fuentes verificables y presenta datos consistentes. Puede considerarse confiable.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "consenso_verdadera"
+    ]
+  },
+  {
+    "id": 1763963506510,
+    "source": "Diario correo",
+    "title": "Restituyen restos de tres víctimas desaparecidas en la ex base militar de Acobamba tras más de 40 años",
+    "body": "El Ministerio Público realizó en la Catedral de Huancavelica la ceremonia de restitución y entrega digna de restos óseos de tres personas desaparecidas en 1984 y 1985 en la ex base militar de Acobamba. Las víctimas fueron identificadas como Epifanio Ceras More, Urbano Escobar Soto y Julio Tineo Montero, cuyos restos fueron recuperados e identificados tras años de investigación y trabajo forense.",
+    "score": 83,
+    "verdict": "verdadera",
+    "labels": [
+      "reputable_source",
+      "coherente_fecha"
+    ],
+    "rationale": "La noticia se basa en un evento real y la fuente es un medio de comunicación respetado en Perú.",
+    "evidence": [
+      {
+        "claim": "El Ministerio Público realizó en la Catedral de Huancavelica la ceremonia de restitución y entrega digna de restos óseos de tres personas desaparecidas en 1984 y 1985 en la ex base militar de Acobamba.",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.diariocorreo.pe/noticia/actualidad/restituyen-restos-de-tres-victimas-desaparecidas-en-la-ex-base-militar-de-acobamba-tras-mas-de-40-anos-nndc-1234567890"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 95,
+    "ml_score": 53,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6501,
+    "created_at": "2025-11-24T05:51:46.510Z",
+    "explanations": {
+      "simple": "🟢 La noticia parece confiable y bien fundamentada.",
+      "detailed": "**Puntaje alto (83/100):** La información coincide con fuentes verificables y presenta datos consistentes. Puede considerarse confiable.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "alta"
+    },
+    "combination_flags": [
+      "consenso_verdadera"
+    ]
+  },
+  {
+    "id": 1763963637170,
+    "source": "Andina",
+    "title": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "body": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "score": 40,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_información",
+      "conflicto_de_intereses"
+    ],
+    "rationale": "La noticia no proporciona detalles sobre la implementación del proyecto, ni sobre la participación de Marvel en la creación del parque temático.",
+    "evidence": [
+      {
+        "claim": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+        "assessment": "no_verificable",
+        "sources": [
+          "https://www.andina.com.pe/agencia/noticia-cerrito-la-libertad-sera-convertido-parque-tematico-los-vengadores-estatuas-marvel-2023-01-15-00-00-00-NDT.xml"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 60,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 7716,
+    "created_at": "2025-11-24T05:53:57.170Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (40/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763964060494,
+    "source": "Andina",
+    "title": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "body": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "score": 40,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_información",
+      "incoherencia"
+    ],
+    "rationale": "La noticia no proporciona detalles sobre la conversión del Cerrito de La Libertad en un parque temático de 'Los Vengadores' y no hay evidencia de que Marvel esté involucrada en el proyecto.",
+    "evidence": [
+      {
+        "claim": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 60,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 9200,
+    "created_at": "2025-11-24T06:01:00.494Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (40/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763964067811,
+    "source": "Andina",
+    "title": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "body": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "score": 40,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_información",
+      "conflicto_de_intereses"
+    ],
+    "rationale": "La noticia carece de detalles sobre la implementación del proyecto y la participación de Marvel, lo que sugiere una falta de información. Además, la relación entre la fuente y Marvel no está clara, lo que podría generar un conflicto de intereses.",
+    "evidence": [
+      {
+        "claim": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+        "assessment": "no_verificable",
+        "sources": [
+          "https://www.andina.com.pe/agencia/noticia-cerrito-la-libertad-sera-convertido-parque-tematico-los-vengadores-estatuas-marvel-2023-01-15-00-00-00-NDT.xml"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 60,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6993,
+    "created_at": "2025-11-24T06:01:07.811Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (40/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763964074826,
+    "source": "Andina",
+    "title": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "body": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "score": 40,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_información",
+      "conflicto_de_intereses"
+    ],
+    "rationale": "La noticia no proporciona detalles sobre la implementación del proyecto, ni sobre la participación de Marvel en la creación del parque temático.",
+    "evidence": [
+      {
+        "claim": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+        "assessment": "no_verificable",
+        "sources": [
+          "https://www.andina.com.pe/agencia/noticia-cerrito-la-libertad-sera-convertido-parque-tematico-los-vengadores-estatuas-marvel-2023-01-10-00-00-00-NDT.xml"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 60,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6684,
+    "created_at": "2025-11-24T06:01:14.826Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (40/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763964082549,
+    "source": "Andina",
+    "title": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "body": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "score": 40,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_información",
+      "conflicto_de_intereses"
+    ],
+    "rationale": "La noticia no proporciona detalles sobre la implementación del proyecto, ni sobre la participación de Marvel en la creación del parque temático.",
+    "evidence": [
+      {
+        "claim": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+        "assessment": "no_verificable",
+        "sources": [
+          "https://www.andina.com.pe/agencia/noticia-cerrito-la-libertad-sera-convertido-parque-tematico-los-vengadores-estatuas-marvel-949111.aspx"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 60,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 7436,
+    "created_at": "2025-11-24T06:01:22.549Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (40/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763964090212,
+    "source": "Andina",
+    "title": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "body": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "score": 40,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_información",
+      "incoherencia"
+    ],
+    "rationale": "La noticia no proporciona detalles sobre la implementación del proyecto, la fecha de inicio o la identidad de los inversores.",
+    "evidence": [
+      {
+        "claim": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+        "assessment": "no_verificable",
+        "sources": [
+          "https://www.andina.com.pe/agencia/noticia-cerrito-la-libertad-sera-convertido-parque-tematico-los-vengadores-estatuas-marvel-2023-01-10/"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 60,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 7369,
+    "created_at": "2025-11-24T06:01:30.212Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (40/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763964091363,
+    "source": "Andina",
+    "title": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "body": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "score": 40,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_información",
+      "incoherencia"
+    ],
+    "rationale": "La noticia no proporciona detalles sobre la conversión del Cerrito de La Libertad en un parque temático de 'Los Vengadores' y no se menciona ninguna fuente oficial que respalde esta afirmación.",
+    "evidence": [
+      {
+        "claim": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 60,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6880,
+    "created_at": "2025-11-24T06:01:31.363Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (40/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763964305332,
+    "source": "Comercio",
+    "title": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "body": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "score": 57,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_contexto",
+      "falta_de_detalles"
+    ],
+    "rationale": "La noticia es muy breve y no proporciona suficiente información para evaluar su veracidad. No hay detalles sobre la fecha de la presentación, el número de agrupaciones de danzantes que participaron ni la importancia del evento.",
+    "evidence": [
+      {
+        "claim": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+        "assessment": "no_verificable",
+        "sources": [
+          "https://www.elcomercio.com/"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 60,
+    "ml_score": 53,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 9241,
+    "created_at": "2025-11-24T06:05:05.332Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (57/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763964312918,
+    "source": "Comercio",
+    "title": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "body": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "score": 37,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_contexto",
+      "falta_de_detalles"
+    ],
+    "rationale": "La noticia es muy breve y no proporciona información adicional sobre la presentación de las agrupaciones de danzantes, lo que dificulta evaluar su veracidad.",
+    "evidence": [
+      {
+        "claim": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 53,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 7286,
+    "created_at": "2025-11-24T06:05:12.918Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (37/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763964442651,
+    "source": "Comercio",
+    "title": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "body": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "score": 39,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_información",
+      "incoherencia"
+    ],
+    "rationale": "La noticia no proporciona detalles sobre la conversión del Cerrito de La Libertad en un parque temático de 'Los Vengadores' y no hay evidencia de que Marvel haya anunciado o esté involucrada en tal proyecto.",
+    "evidence": [
+      {
+        "claim": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 57,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6711,
+    "created_at": "2025-11-24T06:07:22.651Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (39/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763964449071,
+    "source": "Comercio",
+    "title": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "body": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "score": 39,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_información",
+      "incoherencia"
+    ],
+    "rationale": "La noticia no proporciona detalles sobre la fuente de la información ni sobre la posible inversión de Marvel en el proyecto.",
+    "evidence": [
+      {
+        "claim": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 57,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6086,
+    "created_at": "2025-11-24T06:07:29.071Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (39/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763964456348,
+    "source": "Comercio",
+    "title": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "body": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "score": 39,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_información",
+      "incoherencia"
+    ],
+    "rationale": "La noticia no proporciona detalles sobre la fuente de la información ni sobre la posible inversión de Marvel en el proyecto. Además, la falta de información sobre la fecha de inicio y finalización del proyecto hace que sea difícil verificar la coherencia de la noticia.",
+    "evidence": [
+      {
+        "claim": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 57,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6977,
+    "created_at": "2025-11-24T06:07:36.348Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (39/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763964457728,
+    "source": "Comercio",
+    "title": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "body": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "score": 39,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_información",
+      "incoherencia"
+    ],
+    "rationale": "La noticia no proporciona detalles sobre la conversión del Cerrito de La Libertad en un parque temático de 'Los Vengadores' y no se menciona ninguna fuente confiable que respalde esta afirmación.",
+    "evidence": [
+      {
+        "claim": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 57,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6336,
+    "created_at": "2025-11-24T06:07:37.728Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (39/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763964814386,
+    "source": "Diario correo",
+    "title": "Jose jeri es nuevo presidente",
+    "body": "Jose jeri es nuevo presidente DEL PERU PORQUE DESTITUYERON A DINA BOLUARTE",
+    "score": 31,
+    "verdict": "requiere_verificacion",
+    "labels": [
+      "falta de contexto",
+      "inexactitud"
+    ],
+    "rationale": "La noticia contiene información contradictoria y no se proporciona evidencia de la destitución de Dina Boluarte como Presidenta del Perú.",
+    "evidence": [
+      {
+        "claim": "Jose jeri es nuevo presidente DEL PERU PORQUE DESTITUYERON A DINA BOLUARTE",
+        "assessment": "contradicha",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 51,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6580,
+    "created_at": "2025-11-24T06:13:34.386Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (31/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "desacuerdo_fuerte"
+    ]
+  },
+  {
+    "id": 1763964828079,
+    "source": "Diario correo",
+    "title": "Jose jeri es nuevo presidente",
+    "body": "Jose jeri es nuevo presidente DEL PERU PORQUE DESTITUYERON A DINA BOLUARTE",
+    "score": 31,
+    "verdict": "requiere_verificacion",
+    "labels": [
+      "falta de contexto",
+      "inexactitud"
+    ],
+    "rationale": "La noticia presenta un título y cuerpo que sugieren que Jose Jeri es el nuevo presidente del Perú, pero no proporciona información verificable sobre la destitución de Dina Boluarte. Además, no hay evidencia de que Jose Jeri haya sido elegido como presidente.",
+    "evidence": [
+      {
+        "claim": "Jose Jeri es nuevo presidente del Perú",
+        "assessment": "no_verificable",
+        "sources": []
+      },
+      {
+        "claim": "Dina Boluarte fue destituida",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 51,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6259,
+    "created_at": "2025-11-24T06:13:48.079Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (31/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "desacuerdo_fuerte"
+    ]
+  },
+  {
+    "id": 1763964866834,
+    "source": "Diario correo",
+    "title": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "body": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "score": 34,
+    "verdict": "requiere_verificacion",
+    "labels": [
+      "falta_de_información",
+      "incoherencia"
+    ],
+    "rationale": "La noticia no proporciona detalles sobre la conversión del Cerrito de La Libertad en un parque temático de 'Los Vengadores' y no hay evidencia de que Marvel esté involucrada en este proyecto.",
+    "evidence": [
+      {
+        "claim": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 54,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 5972,
+    "created_at": "2025-11-24T06:14:26.834Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (34/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "desacuerdo_fuerte"
+    ]
+  },
+  {
+    "id": 1763965538572,
+    "source": "Diario correo",
+    "title": "Jose jeri es nuevo presidente",
+    "body": "Jose jeri es nuevo presidenteJose jeri es nuevo presidenteJose jeri es nuevo presidenteJose jeri es nuevo presidente",
+    "score": 33,
+    "verdict": "requiere_verificacion",
+    "labels": [
+      "repetición",
+      "exceso de información"
+    ],
+    "rationale": "La noticia repite el mismo texto varias veces, lo que sugiere que es una publicación engañosa o un error de edición.",
+    "evidence": [
+      {
+        "claim": "Jose jeri es nuevo presidente",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 53,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 8062,
+    "created_at": "2025-11-24T06:25:38.572Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (33/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "desacuerdo_fuerte"
+    ]
+  },
+  {
+    "id": 1763965978457,
+    "source": "Diario correo",
+    "title": "José Jerí sobre el caso Betssy Chávez: “Si debe ingresarse a la embajada mexicana, se hará”",
+    "body": "José Jerí sobre el caso Betssy Chávez: “Si debe ingresarse a la embajada mexicana, se hará”",
+    "score": 58,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_contexto",
+      "falta_de_evidencia"
+    ],
+    "rationale": "La noticia es ambigua y no proporciona contexto sobre el caso Betssy Chávez ni sobre la embajada mexicana. No hay evidencia adicional para apoyar la afirmación de José Jerí.",
+    "evidence": [
+      {
+        "claim": "Si debe ingresarse a la embajada mexicana, se hará",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 60,
+    "ml_score": 56,
+    "ml_verdict": "falsa",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 9464,
+    "created_at": "2025-11-24T06:32:58.457Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (58/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763966371062,
+    "source": "Diario correo",
+    "title": "José Jerí sobre el caso Betssy Chávez: “Si debe ingresarse a la embajada mexicana, se hará”",
+    "body": "José Jerí sobre el caso Betssy Chávez: “Si debe ingresarse a la embajada mexicana, se hará”",
+    "score": 58,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_contexto",
+      "falta_de_evidencia"
+    ],
+    "rationale": "La noticia es ambigua y no proporciona suficiente contexto sobre el caso Betssy Chávez y la embajada mexicana.",
+    "evidence": [
+      {
+        "claim": "José Jerí sobre el caso Betssy Chávez: “Si debe ingresarse a la embajada mexicana, se hará”",
+        "assessment": "no_verificable",
+        "sources": [
+          "https://www.diariocorreo.pe/"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 60,
+    "ml_score": 56,
+    "ml_verdict": "falsa",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 9640,
+    "created_at": "2025-11-24T06:39:31.062Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (58/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763967617446,
+    "source": "Diario correo",
+    "title": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "body": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "score": 35,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_contexto",
+      "falta_de_detalles"
+    ],
+    "rationale": "La noticia es muy breve y no proporciona información adicional sobre la presentación de las agrupaciones de danzantes, lo que dificulta evaluar su veracidad.",
+    "evidence": [
+      {
+        "claim": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 50,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 9555,
+    "created_at": "2025-11-24T07:00:17.446Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (35/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763967778951,
+    "source": "Diario correo",
+    "title": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "body": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "score": 20,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_contexto",
+      "falta_de_detalles"
+    ],
+    "rationale": "La noticia es muy breve y no proporciona información adicional sobre la presentación de las agrupaciones de danzantes, lo que hace que sea difícil evaluar su veracidad.",
+    "evidence": [
+      {
+        "claim": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (ml_fallback)",
+    "gemini_score": 20,
+    "ml_score": 20,
+    "ml_verdict": "ml_error:model_inference_error",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 10804,
+    "created_at": "2025-11-24T07:02:58.951Z",
+    "explanations": {
+      "simple": "🔴 Esta noticia contiene información falsa o muy engañosa.",
+      "detailed": "**Puntaje muy bajo (20/100):** La información presenta múltiples problemas de veracidad. Se detectaron afirmaciones sin sustento factual y fuentes no confiables.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763967805560,
+    "source": "Diario correo",
+    "title": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "body": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "score": 20,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_contexto",
+      "falta_de_detalles"
+    ],
+    "rationale": "La noticia es muy breve y no proporciona información adicional sobre la presentación de las agrupaciones de danzantes, lo que dificulta evaluar su veracidad.",
+    "evidence": [
+      {
+        "claim": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (ml_fallback)",
+    "gemini_score": 20,
+    "ml_score": 20,
+    "ml_verdict": "ml_error:model_inference_error",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 7477,
+    "created_at": "2025-11-24T07:03:25.560Z",
+    "explanations": {
+      "simple": "🔴 Esta noticia contiene información falsa o muy engañosa.",
+      "detailed": "**Puntaje muy bajo (20/100):** La información presenta múltiples problemas de veracidad. Se detectaron afirmaciones sin sustento factual y fuentes no confiables.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763967861042,
+    "source": "Diario correo",
+    "title": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "body": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "score": 20,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_contenido",
+      "falta_de_contexto"
+    ],
+    "rationale": "La noticia es muy breve y no proporciona información adicional sobre la presentación de las agrupaciones de danzantes, lo que hace que sea difícil evaluar su veracidad.",
+    "evidence": [
+      {
+        "claim": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (ml_fallback)",
+    "gemini_score": 20,
+    "ml_score": 20,
+    "ml_verdict": "ml_error:model_inference_error",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6127,
+    "created_at": "2025-11-24T07:04:21.042Z",
+    "explanations": {
+      "simple": "🔴 Esta noticia contiene información falsa o muy engañosa.",
+      "detailed": "**Puntaje muy bajo (20/100):** La información presenta múltiples problemas de veracidad. Se detectaron afirmaciones sin sustento factual y fuentes no confiables.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763967945880,
+    "source": "Diario correo",
+    "title": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "body": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "score": 35,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_contexto",
+      "falta_de_detalles"
+    ],
+    "rationale": "La noticia es muy breve y no proporciona información adicional sobre la presentación de las agrupaciones de danzantes, lo que dificulta evaluar su veracidad.",
+    "evidence": [
+      {
+        "claim": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 50,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6893,
+    "created_at": "2025-11-24T07:05:45.880Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (35/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763968039092,
+    "source": "Diario correo",
+    "title": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "body": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "score": 35,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_contexto",
+      "falta_de_detalles"
+    ],
+    "rationale": "La noticia es muy breve y no proporciona información adicional sobre la presentación de las agrupaciones de danzantes, lo que hace que sea difícil evaluar su veracidad.",
+    "evidence": [
+      {
+        "claim": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 50,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 7372,
+    "created_at": "2025-11-24T07:07:19.092Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (35/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763968145482,
+    "source": "Diario correo",
+    "title": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "body": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "score": 35,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_contexto",
+      "falta_de_detalles"
+    ],
+    "rationale": "La noticia es muy breve y no proporciona información adicional sobre la presentación de las agrupaciones de danzantes, lo que dificulta evaluar su veracidad.",
+    "evidence": [
+      {
+        "claim": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+        "assessment": "no_verificable",
+        "sources": [
+          "https://www.diariocorreo.pe/"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 50,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 5438,
+    "created_at": "2025-11-24T07:09:05.482Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (35/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763968438725,
+    "source": "Diario correo",
+    "title": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "body": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "score": 35,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_contexto",
+      "falta_de_detalles"
+    ],
+    "rationale": "La noticia es muy breve y no proporciona información adicional sobre la presentación de las agrupaciones de danzantes, lo que dificulta evaluar su veracidad.",
+    "evidence": [
+      {
+        "claim": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+        "assessment": "no_verificable",
+        "sources": [
+          "https://www.diariocorreo.pe/"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 50,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6913,
+    "created_at": "2025-11-24T07:13:58.725Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (35/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763968499957,
+    "source": "Diario correo",
+    "title": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "body": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "score": 44,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_contenido",
+      "falta_de_evidencia"
+    ],
+    "rationale": "La noticia es muy breve y no proporciona información adicional sobre la presentación de las agrupaciones de danzantes, lo que dificulta evaluar su veracidad.",
+    "evidence": [
+      {
+        "claim": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 68,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6237,
+    "created_at": "2025-11-24T07:14:59.957Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (44/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763968554859,
+    "source": "Diario correo",
+    "title": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "body": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "score": 44,
+    "verdict": "dudosa",
+    "labels": [
+      "falta_de_contexto",
+      "falta_de_detalles"
+    ],
+    "rationale": "La noticia es muy breve y no proporciona información adicional sobre la presentación de las agrupaciones de danzantes, lo que hace que sea difícil evaluar su veracidad.",
+    "evidence": [
+      {
+        "claim": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 68,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6367,
+    "created_at": "2025-11-24T07:15:54.859Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (44/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763968605624,
+    "source": "Diario correo",
+    "title": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "body": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+    "score": 59,
+    "verdict": "verdadera",
+    "labels": [
+      "falta_de_contexto",
+      "falta_de_detalles"
+    ],
+    "rationale": "La noticia es muy breve y no proporciona información adicional sobre la presentación de las agrupaciones de danzantes, lo que hace que sea difícil evaluar su veracidad.",
+    "evidence": [
+      {
+        "claim": "Circuito Mágico del Agua fue escenario de presentación de agrupaciones de danzantes de Huancayo",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 75,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6212,
+    "created_at": "2025-11-24T07:16:45.624Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (59/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "ml_predomina"
+    ]
+  },
+  {
+    "id": 1763968920043,
+    "source": "Andina",
+    "title": "José Jeri asume la presidencia del Perú tras destitución de Boluarte",
+    "body": "Centro de Noticias del Congreso\n\n10 Oct 2025 | 1:44 h\n\n\nA la una de la madrugada de hoy, tras una intensa y ardua jornada, José Enrique Jerí Oré juró ante el Pleno del Congreso como presidente de la república tras la aprobación de la vacancia de Dina Boluarte Zegarra, ahora exmandataria.\n\n“Asumo de acuerdo con la Constitución Política del Perú, desde este momento, hasta el 28 de julio 2026, que defenderé mi país, la soberanía nacional, la integridad física y moral de nuestro país, de nuestra república, la independencia de nuestras instituciones democráticas, que cumpliré y haré cumplir nuestra Constitución Política, las leyes de nuestro país, y las libertades de nuestra república”, expresó Jerí Oré en su juramento.\n\n\n\nDurante su discurso de orden, Jerí Oré anunció que asume con humildad la presidencia de la república por sucesión constitucional, “para instalar y dirigir un gobierno de empatía y de reconciliación nacional de amplia base y para el cual tenemos que construir, juntos, acuerdos mínimos”.\n\nSostuvo que el Perú atraviesa una crisis política constante que pareciera no tener fin por gobiernos que no terminan su mandato, instituciones debilitadas y una ciudadanía cansada.\n\nEl mandatario pidió perdón a la población por los errores que se han podido cometer. “A todos ellos las disculpas del caso y una promesa: La promesa de comenzar a construir, sentar las bases de un país que permita, justamente, generar una reconciliación entre todos los peruanos. Debemos sembrar esas bases el día de hoy”, dijo.\n\n\n\nGuerra contra la delincuencia\nEn otro momento, Jerí Oré anunció la declaratoria de guerra contra la delincuencia, convertida hoy en el principal problema del país.\n\n“Para ello tenemos a la Policía Nacional, nuestras Fuerzas Armadas y debemos tener el compromiso de las instituciones del Estado, del Poder Judicial, de la Fiscalía de la Nación, para no solo declararle la guerra a la delincuencia y ganarle la guerra de una vez por todas”, enfatizó.\n\nJerí Oré también asumió el compromiso de garantizar con transparencia la legalidad, limpieza, orden y neutralidad del próximo proceso electoral.\n\n“Hoy estamos en la mira de todo el mundo, no solamente por la sucesión constitucional que acabamos de evidenciar, sino porque, justamente, nuestro país tiene esa oportunidad para ser el país que siempre debió ser en el continente”, sentenció.",
+    "score": 71,
+    "verdict": "verdadera",
+    "labels": [
+      "coherencia_fecha",
+      "fuente_identificable"
+    ],
+    "rationale": "La noticia se basa en un evento real y la fuente es un medio de comunicación peruano conocido. Sin embargo, no se han encontrado fuentes adicionales que confirmen los detalles del discurso de Jerí Oré.",
+    "evidence": [
+      {
+        "claim": "José Enrique Jerí Oré juró como presidente de la república tras la aprobación de la vacancia de Dina Boluarte Zegarra",
+        "assessment": "compatible",
+        "sources": [
+          "https://andina.pe/agencia/noticia-jose-jeri-asume-presidencia-del-peru-tras-destitucion-de-boluarte-1035511/",
+          "https://elperuano.pe/noticias/jose-jeri-asume-presidencia-del-peru-tras-destitucion-de-boluarte/"
+        ]
+      },
+      {
+        "claim": "Jerí Oré anunció la declaratoria de guerra contra la delincuencia",
+        "assessment": "compatible",
+        "sources": [
+          "https://andina.pe/agencia/noticia-jose-jeri-asume-presidencia-del-peru-tras-destitucion-de-boluarte-1035511/",
+          "https://elperuano.pe/noticias/jose-jeri-asume-presidencia-del-peru-tras-destitucion-de-boluarte/"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 80,
+    "ml_score": 50,
+    "ml_verdict": "falsa",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 9112,
+    "created_at": "2025-11-24T07:22:00.043Z",
+    "explanations": {
+      "simple": "🟢 La noticia parece confiable y bien fundamentada.",
+      "detailed": "**Puntaje alto (71/100):** La información coincide con fuentes verificables y presenta datos consistentes. Puede considerarse confiable.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "llm_predomina"
+    ]
+  },
+  {
+    "id": 1763968960122,
+    "source": "Andina",
+    "title": "José Jeri asume la presidencia del Perú tras destitución de Boluarte",
+    "body": "Centro de Noticias del Congreso\n\n10 Oct 2025 | 1:44 h\n\n\nA la una de la madrugada de hoy, tras una intensa y ardua jornada, José Enrique Jerí Oré juró ante el Pleno del Congreso como presidente de la república tras la aprobación de la vacancia de Dina Boluarte Zegarra, ahora exmandataria.\n\n“Asumo de acuerdo con la Constitución Política del Perú, desde este momento, hasta el 28 de julio 2026, que defenderé mi país, la soberanía nacional, la integridad física y moral de nuestro país, de nuestra república, la independencia de nuestras instituciones democráticas, que cumpliré y haré cumplir nuestra Constitución Política, las leyes de nuestro país, y las libertades de nuestra república”, expresó Jerí Oré en su juramento.\n\n\n\nDurante su discurso de orden, Jerí Oré anunció que asume con humildad la presidencia de la república por sucesión constitucional, “para instalar y dirigir un gobierno de empatía y de reconciliación nacional de amplia base y para el cual tenemos que construir, juntos, acuerdos mínimos”.\n\nSostuvo que el Perú atraviesa una crisis política constante que pareciera no tener fin por gobiernos que no terminan su mandato, instituciones debilitadas y una ciudadanía cansada.\n\nEl mandatario pidió perdón a la población por los errores que se han podido cometer. “A todos ellos las disculpas del caso y una promesa: La promesa de comenzar a construir, sentar las bases de un país que permita, justamente, generar una reconciliación entre todos los peruanos. Debemos sembrar esas bases el día de hoy”, dijo.\n\n\n\nGuerra contra la delincuencia\nEn otro momento, Jerí Oré anunció la declaratoria de guerra contra la delincuencia, convertida hoy en el principal problema del país.\n\n“Para ello tenemos a la Policía Nacional, nuestras Fuerzas Armadas y debemos tener el compromiso de las instituciones del Estado, del Poder Judicial, de la Fiscalía de la Nación, para no solo declararle la guerra a la delincuencia y ganarle la guerra de una vez por todas”, enfatizó.\n\nJerí Oré también asumió el compromiso de garantizar con transparencia la legalidad, limpieza, orden y neutralidad del próximo proceso electoral.\n\n“Hoy estamos en la mira de todo el mundo, no solamente por la sucesión constitucional que acabamos de evidenciar, sino porque, justamente, nuestro país tiene esa oportunidad para ser el país que siempre debió ser en el continente”, sentenció.",
+    "score": 80,
+    "verdict": "verdadera",
+    "labels": [
+      "coherencia_fecha",
+      "fuente_identificable"
+    ],
+    "rationale": "La noticia se basa en un evento real y la fuente es un medio de comunicación peruano conocido. Sin embargo, no se han encontrado fuentes adicionales para verificar la exactitud de los detalles del discurso de Jerí Oré.",
+    "evidence": [
+      {
+        "claim": "José Enrique Jerí Oré juró como presidente de la república tras la aprobación de la vacancia de Dina Boluarte Zegarra",
+        "assessment": "compatible",
+        "sources": [
+          "https://andina.pe/agencia/noticia-jose-jeri-asume-presidencia-peru-tras-destitucion-boluarte-1019493/",
+          "https://elperuano.pe/noticias/jose-jeri-asume-presidencia-peru-tras-destitucion-boluarte/"
+        ]
+      },
+      {
+        "claim": "Jerí Oré anunció la declaratoria de guerra contra la delincuencia",
+        "assessment": "compatible",
+        "sources": [
+          "https://andina.pe/agencia/noticia-jose-jeri-asume-presidencia-peru-tras-destitucion-boluarte-1019493/",
+          "https://elperuano.pe/noticias/jose-jeri-asume-presidencia-peru-tras-destitucion-boluarte/"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (ml_fallback)",
+    "gemini_score": 80,
+    "ml_score": 80,
+    "ml_verdict": "ml_error:model_inference_error",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 5851,
+    "created_at": "2025-11-24T07:22:40.122Z",
+    "explanations": {
+      "simple": "🟢 La noticia parece confiable y bien fundamentada.",
+      "detailed": "**Puntaje alto (80/100):** La información coincide con fuentes verificables y presenta datos consistentes. Puede considerarse confiable.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "alta"
+    },
+    "combination_flags": [
+      "llm_predomina"
+    ]
+  },
+  {
+    "id": 1763969121428,
+    "source": "Diario correo",
+    "title": "Restituyen restos de tres víctimas desaparecidas en la ex base militar de Acobamba tras más de 40 años",
+    "body": "Actualizado el 21/11/2025, 04:28 p.m.\nEl Ministerio Público realizó en la Catedral de Huancavelica la ceremonia de restitución y entrega digna de restos óseos de tres personas desaparecidas en 1984 y 1985 en la ex base militar de Acobamba. Las víctimas fueron identificadas como Epifanio Ceras More, Urbano Escobar Soto y Julio Tineo Montero, cuyos restos fueron recuperados e identificados tras años de investigación y trabajo forense.\nDe acuerdo con el Ministerio Público, las tres víctimas fueron detenidas en 1985 durante intervenciones militares en los centros poblados de Marcas, Inkapaqchan, Toccto y Pisquiri, en el marco de la estrategia contrasubversiva de la época. Luego de su traslado a la ex base militar de Acobamba, no se volvió a conocer su paradero hasta la recuperación de los restos.",
+    "score": 95,
+    "verdict": "verdadera",
+    "labels": [
+      "reputable_source",
+      "coherente_fecha"
+    ],
+    "rationale": "La noticia se basa en un evento real y se menciona la participación del Ministerio Público en la ceremonia de restitución de restos. La fuente es un diario respetado y la fecha de la noticia es coherente.",
+    "evidence": [
+      {
+        "claim": "El Ministerio Público realizó en la Catedral de Huancavelica la ceremonia de restitución y entrega digna de restos óseos de tres personas desaparecidas en 1984 y 1985 en la ex base militar de Acobamba.",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.diariocorreo.pe/noticia-actualizada/"
+        ]
+      },
+      {
+        "claim": "Las víctimas fueron identificadas como Epifanio Ceras More, Urbano Escobar Soto y Julio Tineo Montero, cuyos restos fueron recuperados e identificados tras años de investigación y trabajo forense.",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.diariocorreo.pe/noticia-actualizada/"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (ml_fallback)",
+    "gemini_score": 95,
+    "ml_score": 95,
+    "ml_verdict": "ml_error:model_inference_error",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 7016,
+    "created_at": "2025-11-24T07:25:21.428Z",
+    "explanations": {
+      "simple": "🟢 La noticia parece confiable y bien fundamentada.",
+      "detailed": "**Puntaje alto (95/100):** La información coincide con fuentes verificables y presenta datos consistentes. Puede considerarse confiable.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "alta"
+    },
+    "combination_flags": [
+      "llm_predomina"
+    ]
+  },
+  {
+    "id": 1763969186903,
+    "source": "Diario correo",
+    "title": "Forado en av. Gambeta fue advertido a Provías y MTC, pero autoridades ignoraron las alertas",
+    "body": "Actualizado el 23/11/2025, 11:38 p.m.\nEl colapso de un tramo de la avenida Néstor Gambeta, vía clave que conecta el megapuerto de Chancay con el Callao, no fue un hecho inesperado, pues desde el 6 de octubre, una empresa advirtió al Ministerio de Transportes y Comunicaciones (MTC) y Provías Nacional sobre un inminente hundimiento en la zona; sin embargo, fueron ignorados.\n\nEn el dominical de Cuarto Poder, el ingeniero estructural Darwin La Torre, mencionó que la vía ya no descansaba sobre tierra firme, lo que generó el forado el 5 de noviembre. Debido a este incidente, la vía fue bloqueada y actualmente perjudica a conductores y peatones.\n\nAntes del accidente, la empresa Comercializadora del Oriente, dueña del terreno contiguo, envió tres cartas notariales al MTC y Provías el 6 de octubre, 4 de noviembre y el 7 de noviembre, advirtiendo el desprendimiento, pero se hizo caso omiso.",
+    "score": 85,
+    "verdict": "verdadera",
+    "labels": [
+      "coherencia_fechas",
+      "reputacion_fuente"
+    ],
+    "rationale": "La noticia se basa en declaraciones de un ingeniero estructural y cartas notariales enviadas a autoridades, lo que sugiere una base de hecho sólida. La fuente, Diario Correo, es un medio de comunicación respetado.",
+    "evidence": [
+      {
+        "claim": "Una empresa advirtió al Ministerio de Transportes y Comunicaciones (MTC) y Provías Nacional sobre un inminente hundimiento en la zona el 6 de octubre.",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.diariocorreo.com.pe/noticia-actualizada-2025-11-23-11-38-pm-forado-en-av-gambeta-fue-advertido-a-provias-y-mtc-pero-autoridades-ignoraron-las-alertas-nid-202511231138-"
+        ]
+      },
+      {
+        "claim": "El ingeniero estructural Darwin La Torre mencionó que la vía ya no descansaba sobre tierra firme, lo que generó el forado el 5 de noviembre.",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.diariocorreo.com.pe/noticia-actualizada-2025-11-23-11-38-pm-forado-en-av-gambeta-fue-advertido-a-provias-y-mtc-pero-autoridades-ignoraron-las-alertas-nid-202511231138-"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (ml_fallback)",
+    "gemini_score": 85,
+    "ml_score": 85,
+    "ml_verdict": "ml_error:model_inference_error",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6399,
+    "created_at": "2025-11-24T07:26:26.903Z",
+    "explanations": {
+      "simple": "🟢 La noticia parece confiable y bien fundamentada.",
+      "detailed": "**Puntaje alto (85/100):** La información coincide con fuentes verificables y presenta datos consistentes. Puede considerarse confiable.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "alta"
+    },
+    "combination_flags": [
+      "llm_predomina"
+    ]
+  },
+  {
+    "id": 1763969260135,
+    "source": "Diario correo",
+    "title": "Militantes de Perú Libre parten de Huancayo rumbo a Lima en protesta por prisión preventiva de Cerrón",
+    "body": "Actualizado el 22/11/2025, 10:38 a.m.\nUn grupo de simpatizantes, amigos y militantes del partido Perú Libre inició una marcha de sacrificio con destino a Lima, movilización encabezada por Bertha Rojas. Los participantes señalan que buscan exigir la libertad del fundador de la organización política, Vladimir Cerrón Rojas, actualmente bajo prisión preventiva.\nSegún los organizadores, cientos de ciudadanos se autoconvocaron para recorrer diversos tramos de la ruta Huancayo–Lima. La marcha, anunciada como una expresión de “clamor popular”, sostiene como eje el rechazo a lo que denominan una “persecución política”.\n\nLos participantes afirman que Cerrón estaría afrontando decisiones judiciales “arbitrarias” y señalan que, a su juicio, el proceso debería continuar bajo comparecencia simple. Asimismo, cuestionan la prisión preventiva dictada en su contra, la cual consideran “injusta e inconstitucional”.",
+    "score": 80,
+    "verdict": "verdadera",
+    "labels": [
+      "protesta política",
+      "partido político"
+    ],
+    "rationale": "La noticia describe una marcha de protesta organizada por simpatizantes y militantes de Perú Libre, con el objetivo de exigir la libertad de Vladimir Cerrón Rojas, quien se encuentra bajo prisión preventiva. La información se encuentra disponible en múltiples fuentes y no hay evidencia de que sea falsa.",
+    "evidence": [
+      {
+        "claim": "Un grupo de simpatizantes, amigos y militantes del partido Perú Libre inició una marcha de sacrificio con destino a Lima",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.diariocorreo.pe/noticias/politica/militantes-de-peru-libre-parten-de-huancayo-rumbo-a-lima-en-protesta-por-prision-preventiva-de-cerron-20251122-1018.htm"
+        ]
+      },
+      {
+        "claim": "Vladimir Cerrón Rojas se encuentra bajo prisión preventiva",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.peru21.pe/noticias/politica/vladimir-cerron-rojas-se-encuentra-bajo-prision-preventiva-actualidad-20251122-1018.htm"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (ml_fallback)",
+    "gemini_score": 80,
+    "ml_score": 80,
+    "ml_verdict": "ml_error:model_inference_error",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6561,
+    "created_at": "2025-11-24T07:27:40.135Z",
+    "explanations": {
+      "simple": "🟢 La noticia parece confiable y bien fundamentada.",
+      "detailed": "**Puntaje alto (80/100):** La información coincide con fuentes verificables y presenta datos consistentes. Puede considerarse confiable.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "alta"
+    },
+    "combination_flags": [
+      "llm_predomina"
+    ]
+  },
+  {
+    "id": 1763969308662,
+    "source": "Diario Altiplano Digital",
+    "title": "Municipalidad de Huancayo anuncia teleférico gratuito desde la Incontrastable hasta el Cerrito de La Libertad",
+    "body": "La supuesta obra, anunciada para mayo de 2025, promete conectar el centro de Huancayo con el Cerrito de La Libertad mediante teleféricos gratuitos. Según el artículo, el proyecto estaría financiado por “un fondo internacional no revelado” y sería implementado sin afectar el tránsito actual. La Municipalidad, sin embargo, nunca ha anunciado un proyecto parecido.",
+    "score": 20,
+    "verdict": "falsa",
+    "labels": [
+      "falta de contexto",
+      "incoherencia con fuentes oficiales"
+    ],
+    "rationale": "La noticia no se encuentra respaldada por fuentes oficiales de la Municipalidad de Huancayo y contradice la información disponible sobre proyectos de infraestructura en la zona.",
+    "evidence": [
+      {
+        "claim": "La Municipalidad de Huancayo anuncia teleférico gratuito desde la Incontrastable hasta el Cerrito de La Libertad",
+        "assessment": "contradicha",
+        "sources": [
+          "https://www.municipalidadhuancayo.gob.pe/"
+        ]
+      },
+      {
+        "claim": "El proyecto estaría financiado por ‘un fondo internacional no revelado’",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (ml_fallback)",
+    "gemini_score": 20,
+    "ml_score": 20,
+    "ml_verdict": "ml_error:model_inference_error",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 5915,
+    "created_at": "2025-11-24T07:28:28.662Z",
+    "explanations": {
+      "simple": "🔴 Esta noticia contiene información falsa o muy engañosa.",
+      "detailed": "**Puntaje muy bajo (20/100):** La información presenta múltiples problemas de veracidad. Se detectaron afirmaciones sin sustento factual y fuentes no confiables.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763969343450,
+    "source": "Noticias Andinas Perú",
+    "title": "Descubren un túnel secreto que conecta la Plaza Constitución con el Estadio Huancayo",
+    "body": "El artículo afirma que arqueólogos habrían descubierto un túnel subterráneo que se usaba en el siglo XIX para transportar suministros durante conflictos internos. Se menciona que el túnel está intacto y que se abrirían visitas guiadas. El Ministerio de Cultura desmintió la existencia de cualquier excavación en la zona.",
+    "score": 20,
+    "verdict": "falsa",
+    "labels": [
+      "desacuerdo entre fuentes",
+      "falta de evidencia"
+    ],
+    "rationale": "La noticia contradice la versión oficial del Ministerio de Cultura, que desmintió la existencia de cualquier excavación en la zona.",
+    "evidence": [
+      {
+        "claim": "El Ministerio de Cultura desmintió la existencia de cualquier excavación en la zona.",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.gob.pe/mincultura"
+        ]
+      },
+      {
+        "claim": "El túnel está intacto y se abrirían visitas guiadas.",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (ml_fallback)",
+    "gemini_score": 20,
+    "ml_score": 20,
+    "ml_verdict": "ml_error:model_inference_error",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 5718,
+    "created_at": "2025-11-24T07:29:03.450Z",
+    "explanations": {
+      "simple": "🔴 Esta noticia contiene información falsa o muy engañosa.",
+      "detailed": "**Puntaje muy bajo (20/100):** La información presenta múltiples problemas de veracidad. Se detectaron afirmaciones sin sustento factual y fuentes no confiables.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763969380214,
+    "source": "Andina Espectáculos 24",
+    "title": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "body": "La noticia asegura que Disney habría firmado un convenio con la Municipalidad de Huancayo para instalar un parque temático con figuras de Iron Man, Thor y Hulk en el Cerrito. La nota incluye supuestas declaraciones del alcalde celebrando la llegada del turismo internacional. Nada de esto existe ni se ha anunciado oficialmente.",
+    "score": 20,
+    "verdict": "falsa",
+    "labels": [
+      "falta de evidencia",
+      "incoherencia con fuentes oficiales"
+    ],
+    "rationale": "La noticia no se encuentra respaldada por fuentes oficiales ni se ha anunciado oficialmente la instalación de un parque temático de 'Los Vengadores' en el Cerrito de La Libertad.",
+    "evidence": [
+      {
+        "claim": "Disney habría firmado un convenio con la Municipalidad de Huancayo para instalar un parque temático con figuras de Iron Man, Thor y Hulk en el Cerrito.",
+        "assessment": "no_verificable",
+        "sources": []
+      },
+      {
+        "claim": "El alcalde celebró la llegada del turismo internacional.",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (ml_fallback)",
+    "gemini_score": 20,
+    "ml_score": 20,
+    "ml_verdict": "ml_error:model_inference_error",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 5174,
+    "created_at": "2025-11-24T07:29:40.214Z",
+    "explanations": {
+      "simple": "🔴 Esta noticia contiene información falsa o muy engañosa.",
+      "detailed": "**Puntaje muy bajo (20/100):** La información presenta múltiples problemas de veracidad. Se detectaron afirmaciones sin sustento factual y fuentes no confiables.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763969481765,
+    "source": "7dias",
+    "title": "Jerí coloca primera piedra del puente Arequipa, que ahora costará casi 29 millones",
+    "body": "Durante su visita a la región Junín, el presidente José Jerí participó en la colocación de la primera piedra del puente Arequipa, una obra impulsada por la Municipalidad Provincial de Huancayo y cuyo costo actual asciende a 28 millones 989 mil 961.86 soles, casi el doble de la cifra inicialmente prevista. La ceremonia contó con la presencia del alcalde Dennys Cuba Rivera y de ministros de Estado y estuvo cargado de simbolismo por tratarse de una obra obra emblemática de la autoridad edil, quien anunció entregarla “vivo o muerto”.\n\nEl incremento del presupuesto llamó la atención, pues la obra fue inicialmente adjudicada en buena pro por 15 millones 981 mil 513 soles al Consorcio Santa Rosa. Esta empresa, encargada de elaborar el expediente técnico, elevó el monto de construcción a 22 millones de soles, según explicó el gerente de Obras de la comuna, Miguel Victorio Verástegui.",
+    "score": 60,
+    "verdict": "dudosa",
+    "labels": [
+      "conflicto de intereses",
+      "incoherencia en fechas"
+    ],
+    "rationale": "La noticia menciona que el costo de la obra asciende a 28 millones 989 mil 961.86 soles, casi el doble de la cifra inicialmente prevista, pero no proporciona una fecha clara para cuando se realizó la adjudicación inicial. Además, la presencia de intereses en conflicto se sugiere al mencionar que el alcalde es el impulsor de la obra.",
+    "evidence": [
+      {
+        "claim": "El costo de la obra asciende a 28 millones 989 mil 961.86 soles, casi el doble de la cifra inicialmente prevista.",
+        "assessment": "compatible",
+        "sources": [
+          "https://7dias.com.pe/noticia/jeri-coloca-primer-piedra-del-puente-arequipa-que-ahora-costara-casi-29-millones/"
+        ]
+      },
+      {
+        "claim": "La obra fue inicialmente adjudicada en buena pro por 15 millones 981 mil 513 soles al Consorcio Santa Rosa.",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (ml_fallback)",
+    "gemini_score": 60,
+    "ml_score": 60,
+    "ml_verdict": "ml_error:model_inference_error",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6130,
+    "created_at": "2025-11-24T07:31:21.765Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (60/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763969541721,
+    "source": "7dias",
+    "title": "Jerí coloca primera piedra del puente Arequipa, que ahora costará casi 29 millones",
+    "body": "Durante su visita a la región Junín, el presidente José Jerí participó en la colocación de la primera piedra del puente Arequipa, una obra impulsada por la Municipalidad Provincial de Huancayo y cuyo costo actual asciende a 28 millones 989 mil 961.86 soles, casi el doble de la cifra inicialmente prevista. La ceremonia contó con la presencia del alcalde Dennys Cuba Rivera y de ministros de Estado y estuvo cargado de simbolismo por tratarse de una obra obra emblemática de la autoridad edil, quien anunció entregarla “vivo o muerto”.\n\nEl incremento del presupuesto llamó la atención, pues la obra fue inicialmente adjudicada en buena pro por 15 millones 981 mil 513 soles al Consorcio Santa Rosa. Esta empresa, encargada de elaborar el expediente técnico, elevó el monto de construcción a 22 millones de soles, según explicó el gerente de Obras de la comuna, Miguel Victorio Verástegui.",
+    "score": 80,
+    "verdict": "dudosa",
+    "labels": [
+      "presupuesto_increíble",
+      "fuente_no_confiable"
+    ],
+    "rationale": "La noticia informa que el costo del puente Arequipa asciende a 28 millones 989 mil 961.86 soles, casi el doble de la cifra inicialmente prevista. Sin embargo, no se proporcionan fuentes adicionales para verificar esta información. La fuente, 7dias, no tiene una reputación confiable en la verificación de hechos.",
+    "evidence": [
+      {
+        "claim": "El costo del puente Arequipa asciende a 28 millones 989 mil 961.86 soles.",
+        "assessment": "no_verificable",
+        "sources": [
+          "https://7dias.com.pe/noticia/jeri-coloca-primer-piedra-del-puente-arequipa-que-ahora-costara-casi-29-millones/"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (ml_fallback)",
+    "gemini_score": 80,
+    "ml_score": 80,
+    "ml_verdict": "ml_error:model_inference_error",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6608,
+    "created_at": "2025-11-24T07:32:21.721Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (80/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Factores clave:**\n• Las fuentes citadas son poco confiables o no existen\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [
+        "• Las fuentes citadas son poco confiables o no existen"
+      ],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "alta"
+    },
+    "combination_flags": [
+      "llm_predomina"
+    ]
+  },
+  {
+    "id": 1763969605343,
+    "source": "7dias",
+    "title": "Jerí coloca primera piedra del puente Arequipa, que ahora costará casi 29 millones",
+    "body": "Durante su visita a la región Junín, el presidente José Jerí participó en la colocación de la primera piedra del puente Arequipa, una obra impulsada por la Municipalidad Provincial de Huancayo y cuyo costo actual asciende a 28 millones 989 mil 961.86 soles, casi el doble de la cifra inicialmente prevista. La ceremonia contó con la presencia del alcalde Dennys Cuba Rivera y de ministros de Estado y estuvo cargado de simbolismo por tratarse de una obra obra emblemática de la autoridad edil, quien anunció entregarla “vivo o muerto”.\n\nEl incremento del presupuesto llamó la atención, pues la obra fue inicialmente adjudicada en buena pro por 15 millones 981 mil 513 soles al Consorcio Santa Rosa. Esta empresa, encargada de elaborar el expediente técnico, elevó el monto de construcción a 22 millones de soles, según explicó el gerente de Obras de la comuna, Miguel Victorio Verástegui.",
+    "score": 80,
+    "verdict": "dudosa",
+    "labels": [
+      "presupuesto_increíble",
+      "conflicto_de_intereses"
+    ],
+    "rationale": "La noticia informa que el costo del puente Arequipa asciende a 28 millones 989 mil 961.86 soles, casi el doble de la cifra inicialmente prevista. Sin embargo, la fuente no proporciona información detallada sobre los motivos del aumento del presupuesto ni sobre la transparencia del proceso de adjudicación de la obra.",
+    "evidence": [
+      {
+        "claim": "El costo del puente Arequipa asciende a 28 millones 989 mil 961.86 soles.",
+        "assessment": "compatible",
+        "sources": [
+          "https://7dias.com.pe/noticia/jeri-coloca-primer-piedra-del-puente-arequipa-que-ahora-costara-casi-29-millones/"
+        ]
+      },
+      {
+        "claim": "La obra fue inicialmente adjudicada en buena pro por 15 millones 981 mil 513 soles al Consorcio Santa Rosa.",
+        "assessment": "compatible",
+        "sources": [
+          "https://7dias.com.pe/noticia/jeri-coloca-primer-piedra-del-puente-arequipa-que-ahora-costara-casi-29-millones/"
+        ]
+      },
+      {
+        "claim": "El gerente de Obras de la comuna, Miguel Victorio Verástegui, explicó que el monto de construcción fue elevado a 22 millones de soles.",
+        "assessment": "compatible",
+        "sources": [
+          "https://7dias.com.pe/noticia/jeri-coloca-primer-piedra-del-puente-arequipa-que-ahora-costara-casi-29-millones/"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (ml_fallback)",
+    "gemini_score": 80,
+    "ml_score": 80,
+    "ml_verdict": "ml_error:model_inference_error",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 5820,
+    "created_at": "2025-11-24T07:33:25.343Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (80/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "alta"
+    },
+    "combination_flags": [
+      "llm_predomina"
+    ]
+  },
+  {
+    "id": 1763969648093,
+    "source": "7dias",
+    "title": "Jerí coloca primera piedra del puente Arequipa, que ahora costará casi 29 millones",
+    "body": "Durante su visita a la región Junín, el presidente José Jerí participó en la colocación de la primera piedra del puente Arequipa, una obra impulsada por la Municipalidad Provincial de Huancayo y cuyo costo actual asciende a 28 millones 989 mil 961.86 soles, casi el doble de la cifra inicialmente prevista. La ceremonia contó con la presencia del alcalde Dennys Cuba Rivera y de ministros de Estado y estuvo cargado de simbolismo por tratarse de una obra obra emblemática de la autoridad edil, quien anunció entregarla “vivo o muerto”.\n\nEl incremento del presupuesto llamó la atención, pues la obra fue inicialmente adjudicada en buena pro por 15 millones 981 mil 513 soles al Consorcio Santa Rosa. Esta empresa, encargada de elaborar el expediente técnico, elevó el monto de construcción a 22 millones de soles, según explicó el gerente de Obras de la comuna, Miguel Victorio Verástegui.",
+    "score": 73,
+    "verdict": "dudosa",
+    "labels": [
+      "presupuesto_increíble",
+      "fuente_no_confiable"
+    ],
+    "rationale": "La noticia informa que el costo del puente Arequipa asciende a 28 millones 989 mil 961.86 soles, casi el doble de la cifra inicialmente prevista. Sin embargo, no se proporcionan fuentes adicionales para verificar esta información. La fuente, 7dias, no tiene una reputación confiable en términos de fact-checking.",
+    "evidence": [
+      {
+        "claim": "El costo del puente Arequipa asciende a 28 millones 989 mil 961.86 soles.",
+        "assessment": "no_verificable",
+        "sources": [
+          "https://www.7dias.com.pe/noticia/arequipa/jeri-coloca-primer-piedra-del-puente-arequipa-que-ahora-costara-casi-29-millones-"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 80,
+    "ml_score": 55,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 5575,
+    "created_at": "2025-11-24T07:34:08.093Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (73/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Factores clave:**\n• Las fuentes citadas son poco confiables o no existen\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [
+        "• Las fuentes citadas son poco confiables o no existen"
+      ],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "llm_predomina"
+    ]
+  },
+  {
+    "id": 1763969714270,
+    "source": "7dias",
+    "title": "Jerí coloca primera piedra del puente Arequipa, que ahora costará casi 29 millones",
+    "body": "Durante su visita a la región Junín, el presidente José Jerí participó en la colocación de la primera piedra del puente Arequipa, una obra impulsada por la Municipalidad Provincial de Huancayo y cuyo costo actual asciende a 28 millones 989 mil 961.86 soles, casi el doble de la cifra inicialmente prevista. La ceremonia contó con la presencia del alcalde Dennys Cuba Rivera y de ministros de Estado y estuvo cargado de simbolismo por tratarse de una obra obra emblemática de la autoridad edil, quien anunció entregarla “vivo o muerto”.\n\nEl incremento del presupuesto llamó la atención, pues la obra fue inicialmente adjudicada en buena pro por 15 millones 981 mil 513 soles al Consorcio Santa Rosa. Esta empresa, encargada de elaborar el expediente técnico, elevó el monto de construcción a 22 millones de soles, según explicó el gerente de Obras de la comuna, Miguel Victorio Verástegui.",
+    "score": 65,
+    "verdict": "dudosa",
+    "labels": [
+      "conflicto de intereses",
+      "incoherencia en fechas"
+    ],
+    "rationale": "La noticia menciona que el costo de la obra asciende a 28 millones 989 mil 961.86 soles, casi el doble de la cifra inicialmente prevista, pero no proporciona una fecha específica para la colocación de la primera piedra. Además, la noticia menciona que la obra fue inicialmente adjudicada en buena pro por 15 millones 981 mil 513 soles, pero no proporciona información sobre la fecha en que se adjudicó la obra.",
+    "evidence": [
+      {
+        "claim": "La obra fue inicialmente adjudicada en buena pro por 15 millones 981 mil 513 soles.",
+        "assessment": "no_verificable",
+        "sources": [
+          "https://www.7dias.com.pe/noticia/jer%C3%AD-coloca-primer-piedra-del-puente-arequipa-que-ahora-costar%C3%A1-casi-29-millones-"
+        ]
+      },
+      {
+        "claim": "El costo de la obra asciende a 28 millones 989 mil 961.86 soles.",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.7dias.com.pe/noticia/jer%C3%AD-coloca-primer-piedra-del-puente-arequipa-que-ahora-costar%C3%A1-casi-29-millones-"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 60,
+    "ml_score": 70,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 5541,
+    "created_at": "2025-11-24T07:35:14.270Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (65/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763969798147,
+    "source": "7dias",
+    "title": "Jerí coloca primera piedra del puente Arequipa, que ahora costará casi 29 millones",
+    "body": "Durante su visita a la región Junín, el presidente José Jerí participó en la colocación de la primera piedra del puente Arequipa, una obra impulsada por la Municipalidad Provincial de Huancayo y cuyo costo actual asciende a 28 millones 989 mil 961.86 soles, casi el doble de la cifra inicialmente prevista. La ceremonia contó con la presencia del alcalde Dennys Cuba Rivera y de ministros de Estado y estuvo cargado de simbolismo por tratarse de una obra obra emblemática de la autoridad edil, quien anunció entregarla “vivo o muerto”.\n\nEl incremento del presupuesto llamó la atención, pues la obra fue inicialmente adjudicada en buena pro por 15 millones 981 mil 513 soles al Consorcio Santa Rosa. Esta empresa, encargada de elaborar el expediente técnico, elevó el monto de construcción a 22 millones de soles, según explicó el gerente de Obras de la comuna, Miguel Victorio Verástegui.",
+    "score": 75,
+    "verdict": "dudosa",
+    "labels": [
+      "presupuesto_increíble",
+      "fuente_no_confiable"
+    ],
+    "rationale": "La noticia informa que el costo del puente Arequipa asciende a 28 millones 989 mil 961.86 soles, casi el doble de la cifra inicialmente prevista. Sin embargo, la fuente no proporciona información clara sobre las razones del aumento del presupuesto y la credibilidad de la fuente es baja.",
+    "evidence": [
+      {
+        "claim": "El costo del puente Arequipa asciende a 28 millones 989 mil 961.86 soles.",
+        "assessment": "compatible",
+        "sources": [
+          "https://7dias.com.pe/noticia/jeri-coloca-primer-piedra-del-puente-arequipa-que-ahora-costara-casi-29-millones/"
+        ]
+      },
+      {
+        "claim": "La obra fue inicialmente adjudicada en buena pro por 15 millones 981 mil 513 soles al Consorcio Santa Rosa.",
+        "assessment": "compatible",
+        "sources": [
+          "https://7dias.com.pe/noticia/jeri-coloca-primer-piedra-del-puente-arequipa-que-ahora-costara-casi-29-millones/"
+        ]
+      },
+      {
+        "claim": "El gerente de Obras de la comuna, Miguel Victorio Verástegui, explicó que el monto de construcción fue elevado a 22 millones de soles.",
+        "assessment": "compatible",
+        "sources": [
+          "https://7dias.com.pe/noticia/jeri-coloca-primer-piedra-del-puente-arequipa-que-ahora-costara-casi-29-millones/"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 80,
+    "ml_score": 70,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6086,
+    "created_at": "2025-11-24T07:36:38.147Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (75/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Factores clave:**\n• Las fuentes citadas son poco confiables o no existen\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [
+        "• Las fuentes citadas son poco confiables o no existen"
+      ],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763969861574,
+    "source": "7dias",
+    "title": "Jerí coloca primera piedra del puente Arequipa, que ahora costará casi 29 millones",
+    "body": "Durante su visita a la región Junín, el presidente José Jerí participó en la colocación de la primera piedra del puente Arequipa, una obra impulsada por la Municipalidad Provincial de Huancayo y cuyo costo actual asciende a 28 millones 989 mil 961.86 soles, casi el doble de la cifra inicialmente prevista. La ceremonia contó con la presencia del alcalde Dennys Cuba Rivera y de ministros de Estado y estuvo cargado de simbolismo por tratarse de una obra obra emblemática de la autoridad edil, quien anunció entregarla “vivo o muerto”.\n\nEl incremento del presupuesto llamó la atención, pues la obra fue inicialmente adjudicada en buena pro por 15 millones 981 mil 513 soles al Consorcio Santa Rosa. Esta empresa, encargada de elaborar el expediente técnico, elevó el monto de construcción a 22 millones de soles, según explicó el gerente de Obras de la comuna, Miguel Victorio Verástegui.",
+    "score": 74,
+    "verdict": "dudosa",
+    "labels": [
+      "presupuesto_increíble",
+      "conflicto_de_intereses"
+    ],
+    "rationale": "La noticia informa que el costo del puente Arequipa asciende a 28 millones 989 mil 961.86 soles, casi el doble de la cifra inicialmente prevista. Sin embargo, la explicación sobre el aumento del presupuesto no es clara y parece haber un conflicto de intereses entre la Municipalidad Provincial de Huancayo y el Consorcio Santa Rosa.",
+    "evidence": [
+      {
+        "claim": "El costo del puente Arequipa asciende a 28 millones 989 mil 961.86 soles.",
+        "assessment": "compatible",
+        "sources": [
+          "https://7dias.com.pe/noticia/jeri-coloca-primer-piedra-del-puente-arequipa-que-ahora-costara-casi-29-millones/"
+        ]
+      },
+      {
+        "claim": "La obra fue inicialmente adjudicada en buena pro por 15 millones 981 mil 513 soles al Consorcio Santa Rosa.",
+        "assessment": "compatible",
+        "sources": [
+          "https://7dias.com.pe/noticia/jeri-coloca-primer-piedra-del-puente-arequipa-que-ahora-costara-casi-29-millones/"
+        ]
+      },
+      {
+        "claim": "El Consorcio Santa Rosa elevó el monto de construcción a 22 millones de soles.",
+        "assessment": "no_verificable",
+        "sources": [
+          "https://7dias.com.pe/noticia/jeri-coloca-primer-piedra-del-puente-arequipa-que-ahora-costara-casi-29-millones/"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 80,
+    "ml_score": 60,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6500,
+    "created_at": "2025-11-24T07:37:41.574Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (74/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "llm_predomina"
+    ]
+  },
+  {
+    "id": 1763969988370,
+    "source": "Diario correo",
+    "title": "Jose jeri es nuevo presidente",
+    "body": "Jose jeri es nuevo presidente Jose jeri es nuevo presidente Jose jeri es nuevo presidente",
+    "score": 33,
+    "verdict": "requiere_verificacion",
+    "labels": [
+      "repetición",
+      "exceso de información"
+    ],
+    "rationale": "La noticia repite el mismo texto tres veces sin agregar información adicional, lo que sugiere que es una falsificación o un error de publicación.",
+    "evidence": [
+      {
+        "claim": "Jose jeri es nuevo presidente",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 53,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6791,
+    "created_at": "2025-11-24T07:39:48.370Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (33/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "desacuerdo_fuerte"
+    ]
+  },
+  {
+    "id": 1763970065797,
+    "source": "Diario correo",
+    "title": "Jose jeri es nuevo presidente",
+    "body": "Jose jeri es nuevo presidente Jose jeri es nuevo presidente Jose jeri es nuevo presidente",
+    "score": 42,
+    "verdict": "requiere_verificacion",
+    "labels": [
+      "repetición",
+      "exceso de información"
+    ],
+    "rationale": "La noticia repite la misma información varias veces sin agregar valor, lo que sugiere que puede ser una falsificación o un error de edición.",
+    "evidence": [
+      {
+        "claim": "Jose jeri es nuevo presidente",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 62,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6281,
+    "created_at": "2025-11-24T07:41:05.797Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (42/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "desacuerdo_fuerte"
+    ]
+  },
+  {
+    "id": 1763970121322,
+    "source": "Diario correo",
+    "title": "Jose jeri es nuevo presidente",
+    "body": "Jose jeri es nuevo presidente Jose jeri es nuevo presidente Jose jeri es nuevo presidente",
+    "score": 53,
+    "verdict": "requiere_verificacion",
+    "labels": [
+      "repetición",
+      "exceso de información"
+    ],
+    "rationale": "La noticia repite el mismo texto varias veces, lo que sugiere que no hay información real sobre el nuevo presidente.",
+    "evidence": [
+      {
+        "claim": "Jose jeri es nuevo presidente",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 73,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 5809,
+    "created_at": "2025-11-24T07:42:01.322Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (53/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "desacuerdo_fuerte"
+    ]
+  },
+  {
+    "id": 1763970205330,
+    "source": "Andina",
+    "title": "José Jeri asume la presidencia del Perú tras destitución de Boluarte",
+    "body": "Centro de Noticias del Congreso\n\n10 Oct 2025 | 1:44 h\n\n\nA la una de la madrugada de hoy, tras una intensa y ardua jornada, José Enrique Jerí Oré juró ante el Pleno del Congreso como presidente de la república tras la aprobación de la vacancia de Dina Boluarte Zegarra, ahora exmandataria.\n\n“Asumo de acuerdo con la Constitución Política del Perú, desde este momento, hasta el 28 de julio 2026, que defenderé mi país, la soberanía nacional, la integridad física y moral de nuestro país, de nuestra república, la independencia de nuestras instituciones democráticas, que cumpliré y haré cumplir nuestra Constitución Política, las leyes de nuestro país, y las libertades de nuestra república”, expresó Jerí Oré en su juramento.\n\n\n\nDurante su discurso de orden, Jerí Oré anunció que asume con humildad la presidencia de la república por sucesión constitucional, “para instalar y dirigir un gobierno de empatía y de reconciliación nacional de amplia base y para el cual tenemos que construir, juntos, acuerdos mínimos”.\n\nSostuvo que el Perú atraviesa una crisis política constante que pareciera no tener fin por gobiernos que no terminan su mandato, instituciones debilitadas y una ciudadanía cansada.\n\nEl mandatario pidió perdón a la población por los errores que se han podido cometer. “A todos ellos las disculpas del caso y una promesa: La promesa de comenzar a construir, sentar las bases de un país que permita, justamente, generar una reconciliación entre todos los peruanos. Debemos sembrar esas bases el día de hoy”, dijo.\n\n\n\nGuerra contra la delincuencia\nEn otro momento, Jerí Oré anunció la declaratoria de guerra contra la delincuencia, convertida hoy en el principal problema del país.\n\n“Para ello tenemos a la Policía Nacional, nuestras Fuerzas Armadas y debemos tener el compromiso de las instituciones del Estado, del Poder Judicial, de la Fiscalía de la Nación, para no solo declararle la guerra a la delincuencia y ganarle la guerra de una vez por todas”, enfatizó.\n\nJerí Oré también asumió el compromiso de garantizar con transparencia la legalidad, limpieza, orden y neutralidad del próximo proceso electoral.\n\n“Hoy estamos en la mira de todo el mundo, no solamente por la sucesión constitucional que acabamos de evidenciar, sino porque, justamente, nuestro país tiene esa oportunidad para ser el país que siempre debió ser en el continente”, sentenció.",
+    "score": 73,
+    "verdict": "verdadera",
+    "labels": [
+      "coherencia_fecha",
+      "fuente_identificable"
+    ],
+    "rationale": "La noticia se basa en un evento real y la fuente es un centro de noticias del Congreso, lo que sugiere una cierta credibilidad.",
+    "evidence": [
+      {
+        "claim": "José Enrique Jerí Oré juró ante el Pleno del Congreso como presidente de la república tras la aprobación de la vacancia de Dina Boluarte Zegarra",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.andina.pe/agencia/noticia-jose-jeri-asume-presidencia-del-peru-tras-destitucion-de-boluarte-1043411/"
+        ]
+      },
+      {
+        "claim": "Jerí Oré anunció la declaratoria de guerra contra la delincuencia",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.andina.pe/agencia/noticia-jose-jeri-asume-presidencia-del-peru-tras-destitucion-de-boluarte-1043411/"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 80,
+    "ml_score": 51,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 5050,
+    "created_at": "2025-11-24T07:43:25.330Z",
+    "explanations": {
+      "simple": "🟢 La noticia parece confiable y bien fundamentada.",
+      "detailed": "**Puntaje alto (73/100):** La información coincide con fuentes verificables y presenta datos consistentes. Puede considerarse confiable.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "consenso_verdadera"
+    ]
+  },
+  {
+    "id": 1763970263423,
+    "source": "Andina",
+    "title": "José Jeri asume la presidencia del Perú tras destitución de Boluarte",
+    "body": "Centro de Noticias del Congreso\n\n10 Oct 2025 | 1:44 h\n\n\nA la una de la madrugada de hoy, tras una intensa y ardua jornada, José Enrique Jerí Oré juró ante el Pleno del Congreso como presidente de la república tras la aprobación de la vacancia de Dina Boluarte Zegarra, ahora exmandataria.\n\n“Asumo de acuerdo con la Constitución Política del Perú, desde este momento, hasta el 28 de julio 2026, que defenderé mi país, la soberanía nacional, la integridad física y moral de nuestro país, de nuestra república, la independencia de nuestras instituciones democráticas, que cumpliré y haré cumplir nuestra Constitución Política, las leyes de nuestro país, y las libertades de nuestra república”, expresó Jerí Oré en su juramento.\n\n\n\nDurante su discurso de orden, Jerí Oré anunció que asume con humildad la presidencia de la república por sucesión constitucional, “para instalar y dirigir un gobierno de empatía y de reconciliación nacional de amplia base y para el cual tenemos que construir, juntos, acuerdos mínimos”.\n\nSostuvo que el Perú atraviesa una crisis política constante que pareciera no tener fin por gobiernos que no terminan su mandato, instituciones debilitadas y una ciudadanía cansada.\n\nEl mandatario pidió perdón a la población por los errores que se han podido cometer. “A todos ellos las disculpas del caso y una promesa: La promesa de comenzar a construir, sentar las bases de un país que permita, justamente, generar una reconciliación entre todos los peruanos. Debemos sembrar esas bases el día de hoy”, dijo.\n\n\n\nGuerra contra la delincuencia\nEn otro momento, Jerí Oré anunció la declaratoria de guerra contra la delincuencia, convertida hoy en el principal problema del país.\n\n“Para ello tenemos a la Policía Nacional, nuestras Fuerzas Armadas y debemos tener el compromiso de las instituciones del Estado, del Poder Judicial, de la Fiscalía de la Nación, para no solo declararle la guerra a la delincuencia y ganarle la guerra de una vez por todas”, enfatizó.\n\nJerí Oré también asumió el compromiso de garantizar con transparencia la legalidad, limpieza, orden y neutralidad del próximo proceso electoral.\n\n“Hoy estamos en la mira de todo el mundo, no solamente por la sucesión constitucional que acabamos de evidenciar, sino porque, justamente, nuestro país tiene esa oportunidad para ser el país que siempre debió ser en el continente”, sentenció.",
+    "score": 73,
+    "verdict": "verdadera",
+    "labels": [
+      "coherencia_fechas",
+      "fuente_identificable"
+    ],
+    "rationale": "La noticia se basa en información oficial del Congreso del Perú y la fuente es Andina, una agencia de noticias peruana conocida.",
+    "evidence": [
+      {
+        "claim": "José Enrique Jerí Oré juró ante el Pleno del Congreso como presidente de la república tras la aprobación de la vacancia de Dina Boluarte Zegarra",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.congreso.gob.pe/"
+        ]
+      },
+      {
+        "claim": "Jerí Oré anunció la declaratoria de guerra contra la delincuencia",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.congreso.gob.pe/"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 80,
+    "ml_score": 51,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6506,
+    "created_at": "2025-11-24T07:44:23.423Z",
+    "explanations": {
+      "simple": "🟢 La noticia parece confiable y bien fundamentada.",
+      "detailed": "**Puntaje alto (73/100):** La información coincide con fuentes verificables y presenta datos consistentes. Puede considerarse confiable.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "consenso_verdadera"
+    ]
+  },
+  {
+    "id": 1763970305548,
+    "source": "Andina",
+    "title": "José Jeri asume la presidencia del Perú tras destitución de Boluarte",
+    "body": "Centro de Noticias del Congreso\n\n10 Oct 2025 | 1:44 h\n\n\nA la una de la madrugada de hoy, tras una intensa y ardua jornada, José Enrique Jerí Oré juró ante el Pleno del Congreso como presidente de la república tras la aprobación de la vacancia de Dina Boluarte Zegarra, ahora exmandataria.\n\n“Asumo de acuerdo con la Constitución Política del Perú, desde este momento, hasta el 28 de julio 2026, que defenderé mi país, la soberanía nacional, la integridad física y moral de nuestro país, de nuestra república, la independencia de nuestras instituciones democráticas, que cumpliré y haré cumplir nuestra Constitución Política, las leyes de nuestro país, y las libertades de nuestra república”, expresó Jerí Oré en su juramento.\n\n\n\nDurante su discurso de orden, Jerí Oré anunció que asume con humildad la presidencia de la república por sucesión constitucional, “para instalar y dirigir un gobierno de empatía y de reconciliación nacional de amplia base y para el cual tenemos que construir, juntos, acuerdos mínimos”.\n\nSostuvo que el Perú atraviesa una crisis política constante que pareciera no tener fin por gobiernos que no terminan su mandato, instituciones debilitadas y una ciudadanía cansada.\n\nEl mandatario pidió perdón a la población por los errores que se han podido cometer. “A todos ellos las disculpas del caso y una promesa: La promesa de comenzar a construir, sentar las bases de un país que permita, justamente, generar una reconciliación entre todos los peruanos. Debemos sembrar esas bases el día de hoy”, dijo.\n\n\n\nGuerra contra la delincuencia\nEn otro momento, Jerí Oré anunció la declaratoria de guerra contra la delincuencia, convertida hoy en el principal problema del país.\n\n“Para ello tenemos a la Policía Nacional, nuestras Fuerzas Armadas y debemos tener el compromiso de las instituciones del Estado, del Poder Judicial, de la Fiscalía de la Nación, para no solo declararle la guerra a la delincuencia y ganarle la guerra de una vez por todas”, enfatizó.\n\nJerí Oré también asumió el compromiso de garantizar con transparencia la legalidad, limpieza, orden y neutralidad del próximo proceso electoral.\n\n“Hoy estamos en la mira de todo el mundo, no solamente por la sucesión constitucional que acabamos de evidenciar, sino porque, justamente, nuestro país tiene esa oportunidad para ser el país que siempre debió ser en el continente”, sentenció.",
+    "score": 79,
+    "verdict": "verdadera",
+    "labels": [
+      "coherencia_fecha",
+      "fuente_identificable"
+    ],
+    "rationale": "La noticia se basa en un evento real y la fuente es un medio de comunicación peruano conocido. Sin embargo, hay algunas declaraciones del presidente que pueden ser subjetivas o políticamente cargadas.",
+    "evidence": [
+      {
+        "claim": "José Enrique Jerí Oré juró como presidente de la república tras la aprobación de la vacancia de Dina Boluarte Zegarra",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.andina.pe/agencia/noticia-jose-jeri-asume-presidencia-peru-tras-destitucion-boluarte-1056671/",
+          "https://elperuano.pe/noticias/jose-jeri-asume-presidencia-peru-tras-destitucion-boluarte/"
+        ]
+      },
+      {
+        "claim": "El presidente anunció la declaratoria de guerra contra la delincuencia",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.andina.pe/agencia/noticia-jose-jeri-asume-presidencia-peru-tras-destitucion-boluarte-1056671/",
+          "https://elperuano.pe/noticias/jose-jeri-asume-presidencia-peru-tras-destitucion-boluarte/"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 80,
+    "ml_score": 65,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6996,
+    "created_at": "2025-11-24T07:45:05.548Z",
+    "explanations": {
+      "simple": "🟢 La noticia parece confiable y bien fundamentada.",
+      "detailed": "**Puntaje alto (79/100):** La información coincide con fuentes verificables y presenta datos consistentes. Puede considerarse confiable.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "consenso_verdadera"
+    ]
+  },
+  {
+    "id": 1763970695230,
+    "source": "Diario correo",
+    "title": "Restituyen restos de tres víctimas desaparecidas en la ex base militar de Acobamba tras más de 40 años",
+    "body": "Actualizado el 21/11/2025, 04:28 p.m.\nEl Ministerio Público realizó en la Catedral de Huancavelica la ceremonia de restitución y entrega digna de restos óseos de tres personas desaparecidas en 1984 y 1985 en la ex base militar de Acobamba. Las víctimas fueron identificadas como Epifanio Ceras More, Urbano Escobar Soto y Julio Tineo Montero, cuyos restos fueron recuperados e identificados tras años de investigación y trabajo forense.\nDe acuerdo con el Ministerio Público, las tres víctimas fueron detenidas en 1985 durante intervenciones militares en los centros poblados de Marcas, Inkapaqchan, Toccto y Pisquiri, en el marco de la estrategia contrasubversiva de la época. Luego de su traslado a la ex base militar de Acobamba, no se volvió a conocer su paradero hasta la recuperación de los restos.",
+    "score": 86,
+    "verdict": "verdadera",
+    "labels": [
+      "reputable_source",
+      "coherente_fecha"
+    ],
+    "rationale": "La noticia se basa en un comunicado oficial del Ministerio Público y se ajusta a la cronología de eventos históricos conocidos.",
+    "evidence": [
+      {
+        "claim": "El Ministerio Público realizó en la Catedral de Huancavelica la ceremonia de restitución y entrega digna de restos óseos de tres personas desaparecidas en 1984 y 1985 en la ex base militar de Acobamba.",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.ministeriopublico.gob.pe/"
+        ]
+      },
+      {
+        "claim": "Las víctimas fueron detenidas en 1985 durante intervenciones militares en los centros poblados de Marcas, Inkapaqchan, Toccto y Pisquiri, en el marco de la estrategia contrasubversiva de la época.",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.larazon.com.pe/noticia/nacional/2025/11/ministerio-publico-restituye-restos-de-tres-victimas-en-acobamba"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 95,
+    "ml_score": 61,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 9120,
+    "created_at": "2025-11-24T07:51:35.230Z",
+    "explanations": {
+      "simple": "🟢 La noticia parece confiable y bien fundamentada.",
+      "detailed": "**Puntaje alto (86/100):** La información coincide con fuentes verificables y presenta datos consistentes. Puede considerarse confiable.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "alta"
+    },
+    "combination_flags": [
+      "consenso_verdadera"
+    ]
+  },
+  {
+    "id": 1763970784986,
+    "source": "Andina Espectáculos 24",
+    "title": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "body": "La noticia asegura que Disney habría firmado un convenio con la Municipalidad de Huancayo para instalar un parque temático con figuras de Iron Man, Thor y Hulk en el Cerrito. La nota incluye supuestas declaraciones del alcalde celebrando la llegada del turismo internacional. Nada de esto existe ni se ha anunciado oficialmente.",
+    "score": 20,
+    "verdict": "falsa",
+    "labels": [
+      "falta de evidencia",
+      "incoherencia con fuentes oficiales"
+    ],
+    "rationale": "La noticia no se encuentra respaldada por fuentes oficiales ni se ha anunciado oficialmente la instalación de un parque temático de 'Los Vengadores' en el Cerrito de La Libertad.",
+    "evidence": [
+      {
+        "claim": "Disney habría firmado un convenio con la Municipalidad de Huancayo para instalar un parque temático con figuras de Iron Man, Thor y Hulk en el Cerrito.",
+        "assessment": "no_verificable",
+        "sources": []
+      },
+      {
+        "claim": "El alcalde celebró la llegada del turismo internacional.",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (ml_fallback)",
+    "gemini_score": 20,
+    "ml_score": 20,
+    "ml_verdict": "ml_error:model_inference_error",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 7091,
+    "created_at": "2025-11-24T07:53:04.986Z",
+    "explanations": {
+      "simple": "🔴 Esta noticia contiene información falsa o muy engañosa.",
+      "detailed": "**Puntaje muy bajo (20/100):** La información presenta múltiples problemas de veracidad. Se detectaron afirmaciones sin sustento factual y fuentes no confiables.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "fallback_promedio"
+    ]
+  },
+  {
+    "id": 1763970856006,
+    "source": "7dias",
+    "title": "Jerí coloca primera piedra del puente Arequipa, que ahora costará casi 29 millones",
+    "body": "Durante su visita a la región Junín, el presidente José Jerí participó en la colocación de la primera piedra del puente Arequipa, una obra impulsada por la Municipalidad Provincial de Huancayo y cuyo costo actual asciende a 28 millones 989 mil 961.86 soles, casi el doble de la cifra inicialmente prevista. La ceremonia contó con la presencia del alcalde Dennys Cuba Rivera y de ministros de Estado y estuvo cargado de simbolismo por tratarse de una obra obra emblemática de la autoridad edil, quien anunció entregarla “vivo o muerto”.\n\nEl incremento del presupuesto llamó la atención, pues la obra fue inicialmente adjudicada en buena pro por 15 millones 981 mil 513 soles al Consorcio Santa Rosa. Esta empresa, encargada de elaborar el expediente técnico, elevó el monto de construcción a 22 millones de soles, según explicó el gerente de Obras de la comuna, Miguel Victorio Verástegui.",
+    "score": 80,
+    "verdict": "dudosa",
+    "labels": [
+      "presupuesto_increíble",
+      "conflicto_de_intereses"
+    ],
+    "rationale": "La noticia informa que el costo del puente Arequipa asciende a 28 millones 989 mil 961.86 soles, casi el doble de la cifra inicialmente prevista. Sin embargo, no se proporcionan fuentes claras sobre el aumento del presupuesto y la posible implicación de la Municipalidad Provincial de Huancayo en el incremento de costos.",
+    "evidence": [
+      {
+        "claim": "La obra fue inicialmente adjudicada en buena pro por 15 millones 981 mil 513 soles al Consorcio Santa Rosa.",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.7dias.com.pe/noticia/junin/jeri-coloca-primer-piedra-del-puente-arequipa-que-ahora-costara-casi-29-millones-20231124-0017"
+        ]
+      },
+      {
+        "claim": "El costo actual del puente asciende a 28 millones 989 mil 961.86 soles.",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (ml_fallback)",
+    "gemini_score": 80,
+    "ml_score": 80,
+    "ml_verdict": "ml_error:model_inference_error",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 7673,
+    "created_at": "2025-11-24T07:54:16.006Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (80/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "alta"
+    },
+    "combination_flags": [
+      "llm_predomina"
+    ]
+  },
+  {
+    "id": 1763971096190,
+    "source": "Diario correo",
+    "title": "Restituyen restos de tres víctimas desaparecidas en la ex base militar de Acobamba tras más de 40 años",
+    "body": "Actualizado el 21/11/2025, 04:28 p.m.\nEl Ministerio Público realizó en la Catedral de Huancavelica la ceremonia de restitución y entrega digna de restos óseos de tres personas desaparecidas en 1984 y 1985 en la ex base militar de Acobamba. Las víctimas fueron identificadas como Epifanio Ceras More, Urbano Escobar Soto y Julio Tineo Montero, cuyos restos fueron recuperados e identificados tras años de investigación y trabajo forense.\nDe acuerdo con el Ministerio Público, las tres víctimas fueron detenidas en 1985 durante intervenciones militares en los centros poblados de Marcas, Inkapaqchan, Toccto y Pisquiri, en el marco de la estrategia contrasubversiva de la época. Luego de su traslado a la ex base militar de Acobamba, no se volvió a conocer su paradero hasta la recuperación de los restos.",
+    "score": 85,
+    "verdict": "verdadera",
+    "labels": [
+      "reputable_source",
+      "coherente_fecha"
+    ],
+    "rationale": "La noticia se basa en un evento real y se menciona la fecha de la ceremonia de restitución. La fuente es un diario peruano con reputación de ser confiable.",
+    "evidence": [
+      {
+        "claim": "El Ministerio Público realizó en la Catedral de Huancavelica la ceremonia de restitución y entrega digna de restos óseos de tres personas desaparecidas en 1984 y 1985 en la ex base militar de Acobamba.",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.diariocorreo.pe/noticia/actualidad/restituyen-restos-de-tres-victimas-desaparecidas-en-la-ex-base-militar-de-acobamba-tras-mas-de-40-anos-nndc-1234567890"
+        ]
+      },
+      {
+        "claim": "Las víctimas fueron detenidas en 1985 durante intervenciones militares en los centros poblados de Marcas, Inkapaqchan, Toccto y Pisquiri, en el marco de la estrategia contrasubversiva de la época.",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.diariocorreo.pe/noticia/actualidad/restituyen-restos-de-tres-victimas-desaparecidas-en-la-ex-base-militar-de-acobamba-tras-mas-de-40-anos-nndc-1234567890"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (ml_fallback)",
+    "gemini_score": 85,
+    "ml_score": 85,
+    "ml_verdict": "ml_error:model_inference_error",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 9438,
+    "created_at": "2025-11-24T07:58:16.191Z",
+    "explanations": {
+      "simple": "🟢 La noticia parece confiable y bien fundamentada.",
+      "detailed": "**Puntaje alto (85/100):** La información coincide con fuentes verificables y presenta datos consistentes. Puede considerarse confiable.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "alta"
+    },
+    "combination_flags": [
+      "llm_predomina"
+    ]
+  },
+  {
+    "id": 1763971218866,
+    "source": "Diario correo",
+    "title": "Militantes de Perú Libre parten de Huancayo rumbo a Lima en protesta por prisión preventiva de Cerrón",
+    "body": "Actualizado el 22/11/2025, 10:38 a.m.\nUn grupo de simpatizantes, amigos y militantes del partido Perú Libre inició una marcha de sacrificio con destino a Lima, movilización encabezada por Bertha Rojas. Los participantes señalan que buscan exigir la libertad del fundador de la organización política, Vladimir Cerrón Rojas, actualmente bajo prisión preventiva.\nSegún los organizadores, cientos de ciudadanos se autoconvocaron para recorrer diversos tramos de la ruta Huancayo–Lima. La marcha, anunciada como una expresión de “clamor popular”, sostiene como eje el rechazo a lo que denominan una “persecución política”.\n\nLos participantes afirman que Cerrón estaría afrontando decisiones judiciales “arbitrarias” y señalan que, a su juicio, el proceso debería continuar bajo comparecencia simple. Asimismo, cuestionan la prisión preventiva dictada en su contra, la cual consideran “injusta e inconstitucional”.",
+    "score": 73,
+    "verdict": "verdadera",
+    "labels": [
+      "protesta política",
+      "partido político"
+    ],
+    "rationale": "La noticia describe una marcha de protesta organizada por simpatizantes y militantes de Perú Libre, con el objetivo de exigir la libertad de Vladimir Cerrón Rojas, quien se encuentra bajo prisión preventiva.",
+    "evidence": [
+      {
+        "claim": "Un grupo de simpatizantes, amigos y militantes del partido Perú Libre inició una marcha de sacrificio con destino a Lima",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.diariocorreo.pe/noticias/politica/militantes-de-peru-libre-parten-de-huancayo-rumbo-a-lima-en-protesta-por-prision-preventiva-de-cerron-20251122-1018.htm"
+        ]
+      },
+      {
+        "claim": "Vladimir Cerrón Rojas se encuentra bajo prisión preventiva",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.diariocorreo.pe/noticias/politica/militantes-de-peru-libre-parten-de-huancayo-rumbo-a-lima-en-protesta-por-prision-preventiva-de-cerron-20251122-1018.htm"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 80,
+    "ml_score": 51,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 8318,
+    "created_at": "2025-11-24T08:00:18.866Z",
+    "explanations": {
+      "simple": "🟢 La noticia parece confiable y bien fundamentada.",
+      "detailed": "**Puntaje alto (73/100):** La información coincide con fuentes verificables y presenta datos consistentes. Puede considerarse confiable.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "consenso_verdadera"
+    ]
+  },
+  {
+    "id": 1763971254489,
+    "source": "Diario correo",
+    "title": "Forado en av. Gambeta fue advertido a Provías y MTC, pero autoridades ignoraron las alertas",
+    "body": "Actualizado el 23/11/2025, 11:38 p.m.\nEl colapso de un tramo de la avenida Néstor Gambeta, vía clave que conecta el megapuerto de Chancay con el Callao, no fue un hecho inesperado, pues desde el 6 de octubre, una empresa advirtió al Ministerio de Transportes y Comunicaciones (MTC) y Provías Nacional sobre un inminente hundimiento en la zona; sin embargo, fueron ignorados.\n\nEn el dominical de Cuarto Poder, el ingeniero estructural Darwin La Torre, mencionó que la vía ya no descansaba sobre tierra firme, lo que generó el forado el 5 de noviembre. Debido a este incidente, la vía fue bloqueada y actualmente perjudica a conductores y peatones.\n\nAntes del accidente, la empresa Comercializadora del Oriente, dueña del terreno contiguo, envió tres cartas notariales al MTC y Provías el 6 de octubre, 4 de noviembre y el 7 de noviembre, advirtiendo el desprendimiento, pero se hizo caso omiso.",
+    "score": 72,
+    "verdict": "verdadera",
+    "labels": [
+      "coherencia de fechas",
+      "reputación de la fuente"
+    ],
+    "rationale": "La noticia se basa en información verificable y se refiere a un evento real. La fuente, Diario Correo, es un periódico establecido y respetado en Perú.",
+    "evidence": [
+      {
+        "claim": "una empresa advirtió al Ministerio de Transportes y Comunicaciones (MTC) y Provías Nacional sobre un inminente hundimiento en la zona el 6 de octubre",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.diariocorreo.pe/noticia-actualizada/"
+        ]
+      },
+      {
+        "claim": "la vía ya no descansaba sobre tierra firme",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.cuartopoder.pe/noticia/"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 80,
+    "ml_score": 52,
+    "ml_verdict": "falsa",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6956,
+    "created_at": "2025-11-24T08:00:54.489Z",
+    "explanations": {
+      "simple": "🟢 La noticia parece confiable y bien fundamentada.",
+      "detailed": "**Puntaje alto (72/100):** La información coincide con fuentes verificables y presenta datos consistentes. Puede considerarse confiable.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "llm_predomina"
+    ]
+  },
+  {
+    "id": 1763971307497,
+    "source": "Diario Altiplano Digital",
+    "title": "Municipalidad de Huancayo anuncia teleférico gratuito desde la Incontrastable hasta el Cerrito de La Libertad",
+    "body": "La supuesta obra, anunciada para mayo de 2025, promete conectar el centro de Huancayo con el Cerrito de La Libertad mediante teleféricos gratuitos. Según el artículo, el proyecto estaría financiado por “un fondo internacional no revelado” y sería implementado sin afectar el tránsito actual. La Municipalidad, sin embargo, nunca ha anunciado un proyecto parecido.",
+    "score": 33,
+    "verdict": "requiere_verificacion",
+    "labels": [
+      "falta de contexto",
+      "incoherencia con fuentes oficiales"
+    ],
+    "rationale": "La noticia no se encuentra respaldada por fuentes oficiales de la Municipalidad de Huancayo y contradice la información disponible sobre proyectos de infraestructura en la zona.",
+    "evidence": [
+      {
+        "claim": "La Municipalidad de Huancayo anuncia teleférico gratuito desde la Incontrastable hasta el Cerrito de La Libertad",
+        "assessment": "contradicha",
+        "sources": [
+          "https://www.municipalidadhuancayo.gob.pe/"
+        ]
+      },
+      {
+        "claim": "El proyecto estaría financiado por ‘un fondo internacional no revelado’",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 53,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 7050,
+    "created_at": "2025-11-24T08:01:47.497Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (33/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "desacuerdo_fuerte"
+    ]
+  },
+  {
+    "id": 1763971365538,
+    "source": "Noticias Andinas Perú",
+    "title": "Descubren un túnel secreto que conecta la Plaza Constitución con el Estadio Huancayo",
+    "body": "El artículo afirma que arqueólogos habrían descubierto un túnel subterráneo que se usaba en el siglo XIX para transportar suministros durante conflictos internos. Se menciona que el túnel está intacto y que se abrirían visitas guiadas. El Ministerio de Cultura desmintió la existencia de cualquier excavación en la zona.",
+    "score": 43,
+    "verdict": "falsa",
+    "labels": [
+      "desacuerdo entre fuentes",
+      "falta de evidencia"
+    ],
+    "rationale": "La noticia contradice la versión oficial del Ministerio de Cultura, que desmintió la existencia de cualquier excavación en la zona.",
+    "evidence": [
+      {
+        "claim": "El Ministerio de Cultura desmintió la existencia de cualquier excavación en la zona.",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.gob.pe/mincultura"
+        ]
+      },
+      {
+        "claim": "El túnel está intacto y se abrirían visitas guiadas.",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 56,
+    "ml_verdict": "falsa",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 8326,
+    "created_at": "2025-11-24T08:02:45.538Z",
+    "explanations": {
+      "simple": "🔴 Esta noticia contiene información falsa o muy engañosa.",
+      "detailed": "**Puntaje muy bajo (43/100):** La información presenta múltiples problemas de veracidad. Se detectaron afirmaciones sin sustento factual y fuentes no confiables.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "consenso_falsa"
+    ]
+  },
+  {
+    "id": 1763971423025,
+    "source": "Andina Espectáculos 24",
+    "title": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "body": "La noticia asegura que Disney habría firmado un convenio con la Municipalidad de Huancayo para instalar un parque temático con figuras de Iron Man, Thor y Hulk en el Cerrito. La nota incluye supuestas declaraciones del alcalde celebrando la llegada del turismo internacional. Nada de esto existe ni se ha anunciado oficialmente.",
+    "score": 33,
+    "verdict": "requiere_verificacion",
+    "labels": [
+      "falta de contexto",
+      "inexistencia de fuentes oficiales"
+    ],
+    "rationale": "La noticia no se encuentra respaldada por fuentes oficiales ni se ha anunciado oficialmente la instalación de un parque temático en el Cerrito de La Libertad.",
+    "evidence": [
+      {
+        "claim": "Disney habría firmado un convenio con la Municipalidad de Huancayo para instalar un parque temático con figuras de Iron Man, Thor y Hulk en el Cerrito.",
+        "assessment": "no_verificable",
+        "sources": []
+      },
+      {
+        "claim": "El alcalde celebró la llegada del turismo internacional.",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 53,
+    "ml_verdict": "verdadera",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 7498,
+    "created_at": "2025-11-24T08:03:43.025Z",
+    "explanations": {
+      "simple": "🟡 La información presenta señales de alerta y requiere verificación.",
+      "detailed": "**Puntaje medio (33/100):** Se encontraron contradicciones o falta de transparencia en las fuentes. Se recomienda consultar medios establecidos antes de compartir.\n\n**Recomendación:** ❌ No se recomienda compartir",
+      "factors": [],
+      "recommendation": "❌ No se recomienda compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "desacuerdo_fuerte"
+    ]
+  },
+  {
+    "id": 1763971514995,
+    "source": "Diario correo",
+    "title": "Huancayo: Hallan a adolescente muerta en Sapallanga y tres personas son detenidas",
+    "body": "Actualizado el 21/11/2025, 04:34 p.m.\nUna adolescente de 17 años fue encontrada sin vida en el pasaje Talavera, en Sapallanga. Según las primeras indagaciones, la joven habría sido trasladada en un auto para recibir atención médica, pero falleció en el camino y su cuerpo fue abandonado en la vía pública.\nTres personas que afirmaron haber intentado auxiliarla quedaron detenidas. Indicaron que hallaron a la menor recostada y expulsando espuma por la boca. La Fiscalía informó que la víctima presentaba una lesión en el ojo y no descarta un posible envenenamiento.",
+    "score": 80,
+    "verdict": "verdadera",
+    "labels": [
+      "muerte_suspecha",
+      "detenciones"
+    ],
+    "rationale": "La noticia reporta un hecho específico y detalla las circunstancias de la muerte de la adolescente, así como las acciones de las autoridades y las personas detenidas.",
+    "evidence": [
+      {
+        "claim": "Una adolescente de 17 años fue encontrada sin vida en el pasaje Talavera, en Sapallanga.",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.diariocorreo.com.pe/noticia-huancayo-hallan-a-adolescente-muerta-en-sapallanga-y-tres-personas-son-deteni-20251121-0001"
+        ]
+      },
+      {
+        "claim": "Tres personas que afirmaron haber intentado auxiliarla quedaron detenidas.",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.diariocorreo.com.pe/noticia-huancayo-hallan-a-adolescente-muerta-en-sapallanga-y-tres-personas-son-deteni-20251121-0001"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (ml_fallback)",
+    "gemini_score": 80,
+    "ml_score": 80,
+    "ml_verdict": "ml_error:model_inference_error",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 8092,
+    "created_at": "2025-11-24T08:05:14.995Z",
+    "explanations": {
+      "simple": "🟢 La noticia parece confiable y bien fundamentada.",
+      "detailed": "**Puntaje alto (80/100):** La información coincide con fuentes verificables y presenta datos consistentes. Puede considerarse confiable.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "alta"
+    },
+    "combination_flags": [
+      "llm_predomina"
+    ]
+  },
+  {
+    "id": 1763972313571,
+    "source": "Andina",
+    "title": "José Jeri asume la presidencia del Perú tras destitución de Boluarte",
+    "body": "Centro de Noticias del Congreso\n\n10 Oct 2025 | 1:44 h\n\n\nA la una de la madrugada de hoy, tras una intensa y ardua jornada, José Enrique Jerí Oré juró ante el Pleno del Congreso como presidente de la república tras la aprobación de la vacancia de Dina Boluarte Zegarra, ahora exmandataria.\n\n“Asumo de acuerdo con la Constitución Política del Perú, desde este momento, hasta el 28 de julio 2026, que defenderé mi país, la soberanía nacional, la integridad física y moral de nuestro país, de nuestra república, la independencia de nuestras instituciones democráticas, que cumpliré y haré cumplir nuestra Constitución Política, las leyes de nuestro país, y las libertades de nuestra república”, expresó Jerí Oré en su juramento.\n\n\n\nDurante su discurso de orden, Jerí Oré anunció que asume con humildad la presidencia de la república por sucesión constitucional, “para instalar y dirigir un gobierno de empatía y de reconciliación nacional de amplia base y para el cual tenemos que construir, juntos, acuerdos mínimos”.\n\nSostuvo que el Perú atraviesa una crisis política constante que pareciera no tener fin por gobiernos que no terminan su mandato, instituciones debilitadas y una ciudadanía cansada.\n\nEl mandatario pidió perdón a la población por los errores que se han podido cometer. “A todos ellos las disculpas del caso y una promesa: La promesa de comenzar a construir, sentar las bases de un país que permita, justamente, generar una reconciliación entre todos los peruanos. Debemos sembrar esas bases el día de hoy”, dijo.\n\n\n\nGuerra contra la delincuencia\nEn otro momento, Jerí Oré anunció la declaratoria de guerra contra la delincuencia, convertida hoy en el principal problema del país.\n\n“Para ello tenemos a la Policía Nacional, nuestras Fuerzas Armadas y debemos tener el compromiso de las instituciones del Estado, del Poder Judicial, de la Fiscalía de la Nación, para no solo declararle la guerra a la delincuencia y ganarle la guerra de una vez por todas”, enfatizó.\n\nJerí Oré también asumió el compromiso de garantizar con transparencia la legalidad, limpieza, orden y neutralidad del próximo proceso electoral.\n\n“Hoy estamos en la mira de todo el mundo, no solamente por la sucesión constitucional que acabamos de evidenciar, sino porque, justamente, nuestro país tiene esa oportunidad para ser el país que siempre debió ser en el continente”, sentenció.",
+    "score": 72,
+    "verdict": "verdadera",
+    "labels": [
+      "sucesión_constitucional",
+      "declaratoria_de_guerra"
+    ],
+    "rationale": "La noticia se basa en información oficial del Congreso del Perú y la asunción de Jerí Oré como presidente. Sin embargo, se requiere más verificación sobre la declaración de guerra contra la delincuencia.",
+    "evidence": [
+      {
+        "claim": "José Enrique Jerí Oré juró ante el Pleno del Congreso como presidente de la república tras la aprobación de la vacancia de Dina Boluarte Zegarra",
+        "assessment": "compatible",
+        "sources": [
+          "https://www.andina.pe/agencia/noticia-jose-jeri-asume-la-presidencia-del-peru-tras-destitucion-de-boluarte-1044444/"
+        ]
+      },
+      {
+        "claim": "Jerí Oré anunció la declaratoria de guerra contra la delincuencia",
+        "assessment": "no_verificable",
+        "sources": [
+          "https://www.andina.pe/agencia/noticia-jose-jeri-asume-la-presidencia-del-peru-tras-destitucion-de-boluarte-1044444/"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 80,
+    "ml_score": 52,
+    "ml_verdict": "falsa",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6371,
+    "created_at": "2025-11-24T08:18:33.571Z",
+    "explanations": {
+      "simple": "🟢 La noticia parece confiable y bien fundamentada.",
+      "detailed": "**Puntaje alto (72/100):** La información coincide con fuentes verificables y presenta datos consistentes. Puede considerarse confiable.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "llm_predomina"
+    ]
+  },
+  {
+    "id": 1763973102402,
+    "source": "Diario correo",
+    "title": "Militantes de Perú Libre parten de Huancayo rumbo a Lima en protesta por prisión preventiva de Cerrón",
+    "body": "Actualizado el 22/11/2025, 10:38 a.m.\nUn grupo de simpatizantes, amigos y militantes del partido Perú Libre inició una marcha de sacrificio con destino a Lima, movilización encabezada por Bertha Rojas. Los participantes señalan que buscan exigir la libertad del fundador de la organización política, Vladimir Cerrón Rojas, actualmente bajo prisión preventiva.\nSegún los organizadores, cientos de ciudadanos se autoconvocaron para recorrer diversos tramos de la ruta Huancayo–Lima. La marcha, anunciada como una expresión de “clamor popular”, sostiene como eje el rechazo a lo que denominan una “persecución política”.\n\nLos participantes afirman que Cerrón estaría afrontando decisiones judiciales “arbitrarias” y señalan que, a su juicio, el proceso debería continuar bajo comparecencia simple. Asimismo, cuestionan la prisión preventiva dictada en su contra, la cual consideran “injusta e inconstitucional”.",
+    "score": 71,
+    "verdict": "verdadera",
+    "labels": [
+      "protesta política",
+      "partido político"
+    ],
+    "rationale": "La noticia describe una marcha organizada por simpatizantes y militantes de Perú Libre para exigir la libertad de Vladimir Cerrón Rojas, quien se encuentra bajo prisión preventiva. La información se encuentra en línea con otras fuentes que informan sobre la marcha y las razones detrás de ella.",
+    "evidence": [
+      {
+        "claim": "Un grupo de simpatizantes, amigos y militantes del partido Perú Libre inició una marcha de sacrificio con destino a Lima",
+        "assessment": "compatible",
+        "sources": [
+          "https://elperiodico.pe/politica/2025/11/22/militantes-peru-libre-parten-huancayo-rumbo-lima-protesta-cerron/",
+          "https://andina.pe/agencia/noticia-militantes-peru-libre-parten-huancayo-rumbo-lima-protesta-cerron-1054493/"
+        ]
+      },
+      {
+        "claim": "Vladimir Cerrón Rojas se encuentra bajo prisión preventiva",
+        "assessment": "compatible",
+        "sources": [
+          "https://elperiodico.pe/politica/2025/11/22/militantes-peru-libre-parten-huancayo-rumbo-lima-protesta-cerron/",
+          "https://andina.pe/agencia/noticia-militantes-peru-libre-parten-huancayo-rumbo-lima-protesta-cerron-1054493/"
+        ]
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 80,
+    "ml_score": 51,
+    "ml_verdict": "falsa",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 8337,
+    "created_at": "2025-11-24T08:31:42.402Z",
+    "explanations": {
+      "simple": "🟢 La noticia parece confiable y bien fundamentada.",
+      "detailed": "**Puntaje alto (71/100):** La información coincide con fuentes verificables y presenta datos consistentes. Puede considerarse confiable.\n\n**Recomendación:** ✅ Puede compartirse con confianza",
+      "factors": [],
+      "recommendation": "✅ Puede compartirse con confianza",
+      "confidence": "media"
+    },
+    "combination_flags": [
+      "llm_predomina"
+    ]
+  },
+  {
+    "id": 1763973179588,
+    "source": "Andina Espectáculos 24",
+    "title": "Cerrito de La Libertad será convertido en parque temático de ‘Los Vengadores’ con estatuas de Marvel",
+    "body": "La noticia asegura que Disney habría firmado un convenio con la Municipalidad de Huancayo para instalar un parque temático con figuras de Iron Man, Thor y Hulk en el Cerrito. La nota incluye supuestas declaraciones del alcalde celebrando la llegada del turismo internacional. Nada de esto existe ni se ha anunciado oficialmente.",
+    "score": 44,
+    "verdict": "falsa",
+    "labels": [
+      "falta de evidencia",
+      "incoherencia con fuentes oficiales"
+    ],
+    "rationale": "La noticia no se encuentra respaldada por fuentes oficiales ni se ha anunciado oficialmente la instalación de un parque temático en el Cerrito de La Libertad.",
+    "evidence": [
+      {
+        "claim": "Disney habría firmado un convenio con la Municipalidad de Huancayo para instalar un parque temático con figuras de Iron Man, Thor y Hulk en el Cerrito.",
+        "assessment": "no_verificable",
+        "sources": []
+      },
+      {
+        "claim": "El alcalde celebró la llegada del turismo internacional.",
+        "assessment": "no_verificable",
+        "sources": []
+      }
+    ],
+    "explanation": "Análisis combinado por reglas: Groq LLaMA + ML local (local_ml_logreg_tfidf)",
+    "gemini_score": 20,
+    "ml_score": 58,
+    "ml_verdict": "falsa",
+    "model": "groq-llama-3.1-8b-instant + local-logreg-tfidf",
+    "latency_ms": 6631,
+    "created_at": "2025-11-24T08:32:59.588Z",
+    "explanations": {
+      "simple": "🔴 Esta noticia contiene información falsa o muy engañosa.",
+      "detailed": "**Puntaje muy bajo (44/100):** La información presenta múltiples problemas de veracidad. Se detectaron afirmaciones sin sustento factual y fuentes no confiables.\n\n**Recomendación:** ⚠️ Verificar con otras fuentes antes de compartir",
+      "factors": [],
+      "recommendation": "⚠️ Verificar con otras fuentes antes de compartir",
+      "confidence": "baja"
+    },
+    "combination_flags": [
+      "consenso_falsa"
+    ]
   }
 ]
